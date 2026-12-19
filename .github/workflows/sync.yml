@@ -1,0 +1,58 @@
+name: Sync curated list
+
+on:
+  schedule:
+    # Daily incremental sync at 04:17 UTC.
+    - cron: "17 4 * * *"
+    # Weekly full refresh on Sunday at 05:41 UTC.
+    - cron: "41 5 * * 0"
+  workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: Fetch every tool, category, and guide page
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-curated-list
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync from hackingtools.ai
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "41 5 * * 0" ]; then
+            python3 scripts/sync.py --full
+          elif [ "${{ github.event.inputs.full_refresh }}" = "true" ]; then
+            python3 scripts/sync.py --full
+          else
+            python3 scripts/sync.py
+          fi
+
+      - name: Validate generated files
+        run: python3 scripts/check.py
+
+      - name: Commit and push if the catalog changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tools.json README.md
+          if git diff --cached --quiet; then
+            echo "No catalog changes to commit."
+            exit 0
+          fi
+          git commit -m "Sync curated tools from hackingtools.ai"
+          git push

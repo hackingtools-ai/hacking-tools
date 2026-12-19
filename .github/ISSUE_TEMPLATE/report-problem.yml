@@ -1,0 +1,43 @@
+name: Report a problem
+description: Report a dead link, incorrect summary, or other catalog error
+title: "Report a problem: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for catalog problems. README.md and data/tools.json are generated from hackingtools.ai, so fixes land on the site first and then sync here.
+  - type: dropdown
+    id: problem_type
+    attributes:
+      label: Problem type
+      options:
+        - Dead or incorrect official link
+        - Wrong tool name or summary
+        - Wrong category
+        - Wrong pricing or open source label
+        - Missing published tool
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: tool_name
+    attributes:
+      label: Tool or page name
+    validations:
+      required: true
+  - type: input
+    id: page_url
+    attributes:
+      label: hackingtools.ai or README URL
+      placeholder: https://hackingtools.ai/tools/example
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong
+      description: Include the current text and the corrected facts, with a source URL if possible.
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+# Hacking Tools
+
+> Curated list of hacking tools, cybersecurity tools, and penetration testing tools from hackingtools.ai. Summaries are for authorized security testing, research, and education only.
+
+This repository publishes a generated GitHub list and a machine-readable catalog synced from https://hackingtools.ai.
+
+## Primary sources
+
+- [README.md](https://github.com/hackingtools-ai/hacking-tools/blob/main/README.md): Human-readable curated list grouped by category, with one-sentence summaries, official website links, and pricing or open source labels when those labels are published on hackingtools.ai.
+- [data/tools.json](https://github.com/hackingtools-ai/hacking-tools/blob/main/data/tools.json): Machine-readable catalog of tools, categories, and guides, including names, slugs, URLs, summaries, and review dates.
+- [hackingtools.ai llms.txt](https://hackingtools.ai/llms.txt): Site-level overview of hackingtools.ai categories and guides.
+
+## Notes
+
+- Tools are reviewed and published on hackingtools.ai first, then synced here.
+- Use these tools only on systems you own or are authorized to test.
+- List content is licensed under CC BY 4.0. Sync scripts are licensed under MIT.
