@@ -1,0 +1,93 @@
+name: Suggest a tool
+description: Propose a legitimate security tool for review on hackingtools.ai
+title: "Suggest a tool: "
+labels:
+  - suggestion
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tools are reviewed and published on hackingtools.ai first, then synced here automatically.
+        Direct README pull requests are not accepted because the list is generated.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+      description: Use the official product or project name.
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: Official website URL
+      description: Link to the official project or vendor page. Do not use tracking parameters.
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Choose the closest primary category.
+      options:
+        - Offensive Security & Pentesting
+        - OSINT & Reconnaissance
+        - Application Security
+        - Defensive Security & Monitoring
+        - Training & Labs
+        - Cloud Security
+        - Threat Intelligence
+        - Identity & Access
+        - Malware Analysis & Reverse Engineering
+        - Vulnerability Management
+        - Mobile Security
+        - AI & LLM Security
+        - Digital Forensics & Incident Response
+        - Wireless Security
+        - Web3 & Blockchain Security
+        - Network Security & Monitoring
+        - Secrets & Software Supply Chain
+        - Adversary Simulation & Purple Teaming
+        - Hardware & IoT Security
+        - Honeypots & Deception
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      description: Only choose a value if it is stated on the official site.
+      options:
+        - Free
+        - Freemium
+        - Paid
+        - Unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: open_source
+    attributes:
+      label: Open source
+      options:
+        - "Yes"
+        - "No"
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: One factual sentence
+      description: Describe what the tool does. Do not include marketing language.
+    validations:
+      required: true
+  - type: checkboxes
+    id: legitimacy
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is a legitimate security tool intended for authorized testing, defense, research, or education.
+          required: true
+        - label: This is not a phishing kit, stealer, card generator, DDoS or booter service, or similar abuse tool.
+          required: true
