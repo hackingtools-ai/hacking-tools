@@ -2,7 +2,7 @@
   "categories": [
     {
       "description": "Offensive security tools for authorized testing: exploitation frameworks, network scanning, password auditing, pentest distros and AI pentest agents.",
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-19",
       "name": "Offensive Security & Pentesting",
       "order": 0,
       "slug": "offensive-security",
@@ -10,7 +10,7 @@
     },
     {
       "description": "Tools and services for gathering information from public sources: internet-wide search engines, attack-surface discovery, and domain and certificate intelligence.",
-      "lastmod": "2026-10-25",
+      "lastmod": "2026-12-19",
       "name": "OSINT & Reconnaissance",
       "order": 1,
       "slug": "osint",
@@ -50,7 +50,7 @@
     },
     {
       "description": "Feeds, platforms and tooling that collect, enrich and operationalize indicators and adversary tradecraft.",
-      "lastmod": "2026-11-30",
+      "lastmod": "2026-12-19",
       "name": "Threat Intelligence",
       "order": 6,
       "slug": "threat-intelligence",
@@ -66,7 +66,7 @@
     },
     {
       "description": "Sandboxes, disassemblers, debuggers and related tooling for examining suspicious binaries and scripts in controlled environments.",
-      "lastmod": "2026-11-30",
+      "lastmod": "2026-12-19",
       "name": "Malware Analysis & Reverse Engineering",
       "order": 8,
       "slug": "malware-analysis",
@@ -74,7 +74,7 @@
     },
     {
       "description": "Discovery, prioritization and tracking of known weaknesses across assets: vulnerability scanners, prioritization platforms and remediation workflows.",
-      "lastmod": "2026-11-24",
+      "lastmod": "2026-12-19",
       "name": "Vulnerability Management",
       "order": 9,
       "slug": "vulnerability-management",
@@ -98,7 +98,7 @@
     },
     {
       "description": "Digital forensics and incident response (DFIR) tools for collecting evidence, building timelines, analyzing disks and memory, and managing incident cases.",
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-19",
       "name": "Digital Forensics & Incident Response",
       "order": 12,
       "slug": "digital-forensics-incident-response",
@@ -1992,6 +1992,28 @@
       "summary": "Evil-WinRM is a free open-source WinRM shell for authorized Windows and Active Directory penetration tests and lab assessments."
     },
     {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": "2026-12-19",
+      "hackingtools_url": "https://hackingtools.ai/tools/exploit-db",
+      "last_reviewed": "2026-12-19",
+      "lastmod": "2026-12-19",
+      "name": "Exploit-DB",
+      "official_url": "https://www.exploit-db.com",
+      "open_source": null,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Vulnerability Management",
+          "slug": "vulnerability-management",
+          "url": "https://hackingtools.ai/categories/vulnerability-management"
+        }
+      ],
+      "slug": "exploit-db",
+      "summary": "Exploit-DB is a free public archive of exploits, proof of concept code and shellcode used to research known vulnerabilities for pentesters and researchers."
+    },
+    {
       "category": "Hardware & IoT Security",
       "category_slug": "hardware-iot-security",
       "category_url": "https://hackingtools.ai/categories/hardware-iot-security",
@@ -2088,6 +2110,28 @@
       "secondary_categories": [],
       "slug": "flare-floss",
       "summary": "FLOSS is a free open-source tool from Mandiant's FLARE team used to extract obfuscated strings from malware for analysts and reverse engineers."
+    },
+    {
+      "category": "Malware Analysis & Reverse Engineering",
+      "category_slug": "malware-analysis",
+      "category_url": "https://hackingtools.ai/categories/malware-analysis",
+      "date_modified": "2026-12-19",
+      "hackingtools_url": "https://hackingtools.ai/tools/flare-vm",
+      "last_reviewed": "2026-12-19",
+      "lastmod": "2026-12-19",
+      "name": "FLARE VM",
+      "official_url": "https://github.com/mandiant/flare-vm",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Digital Forensics & Incident Response",
+          "slug": "digital-forensics-incident-response",
+          "url": "https://hackingtools.ai/categories/digital-forensics-incident-response"
+        }
+      ],
+      "slug": "flare-vm",
+      "summary": "FLARE VM is a free, open source script collection used to turn a Windows virtual machine into a ready reverse engineering lab for malware analysts."
     },
     {
       "category": "Hardware & IoT Security",
@@ -2220,6 +2264,28 @@
       ],
       "slug": "ghidra",
       "summary": "NSA open-source software reverse-engineering suite for disassembly, decompilation and binary analysis on many processor architectures."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/ghostwriter",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Ghostwriter",
+      "official_url": "https://www.ghostwriter.wiki",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Adversary Simulation & Purple Teaming",
+          "slug": "adversary-simulation-purple-teaming",
+          "url": "https://hackingtools.ai/categories/adversary-simulation-purple-teaming"
+        }
+      ],
+      "slug": "ghostwriter",
+      "summary": "Ghostwriter is a free, open-source platform used to manage penetration testing projects and generate client reports for red teams and security consultancies."
     },
     {
       "category": "AI & LLM Security",
@@ -3220,6 +3286,28 @@
       "secondary_categories": [],
       "slug": "lynis",
       "summary": "Lynis is a free host auditing tool used to scan Linux, macOS, and UNIX systems for hardening gaps for system administrators and defensive teams."
+    },
+    {
+      "category": "OSINT & Reconnaissance",
+      "category_slug": "osint",
+      "category_url": "https://hackingtools.ai/categories/osint",
+      "date_modified": "2026-12-19",
+      "hackingtools_url": "https://hackingtools.ai/tools/maigret",
+      "last_reviewed": "2026-12-19",
+      "lastmod": "2026-12-19",
+      "name": "Maigret",
+      "official_url": "https://maigret.readthedocs.io",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Threat Intelligence",
+          "slug": "threat-intelligence",
+          "url": "https://hackingtools.ai/categories/threat-intelligence"
+        }
+      ],
+      "slug": "maigret",
+      "summary": "Maigret is a free, open source OSINT tool used to find accounts tied to a username across thousands of websites and build a profile report for investigators."
     },
     {
       "category": "Network Security & Monitoring",
@@ -4566,6 +4654,28 @@
       "category_slug": "cloud-security",
       "category_url": "https://hackingtools.ai/categories/cloud-security",
       "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/scoutsuite",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "ScoutSuite",
+      "official_url": "https://github.com/nccgroup/ScoutSuite",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Defensive Security & Monitoring",
+          "slug": "defensive-security",
+          "url": "https://hackingtools.ai/categories/defensive-security"
+        }
+      ],
+      "slug": "scoutsuite",
+      "summary": "ScoutSuite is a free, open-source multi-cloud auditing tool used to assess AWS, Azure and GCP configurations for cloud security teams and auditors."
+    },
+    {
+      "category": "Cloud Security",
+      "category_slug": "cloud-security",
+      "category_url": "https://hackingtools.ai/categories/cloud-security",
+      "date_modified": null,
       "hackingtools_url": "https://hackingtools.ai/tools/scubagear",
       "last_reviewed": null,
       "lastmod": null,
@@ -4980,6 +5090,28 @@
       "secondary_categories": [],
       "slug": "sops",
       "summary": "SOPS is a free secrets editor used to encrypt values inside YAML, JSON, and env files for platform and DevOps teams who keep secrets in Git."
+    },
+    {
+      "category": "OSINT & Reconnaissance",
+      "category_slug": "osint",
+      "category_url": "https://hackingtools.ai/categories/osint",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/spiderfoot",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "SpiderFoot",
+      "official_url": "https://github.com/smicallef/spiderfoot",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Threat Intelligence",
+          "slug": "threat-intelligence",
+          "url": "https://hackingtools.ai/categories/threat-intelligence"
+        }
+      ],
+      "slug": "spiderfoot",
+      "summary": "SpiderFoot is a free, open-source OSINT automation tool used to map domains, IPs, emails and exposed assets for security teams and threat intel analysts."
     },
     {
       "category": "Defensive Security & Monitoring",
