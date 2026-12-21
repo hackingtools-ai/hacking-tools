@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-19. Tools: 294. Categories: 20. Guides: 6.
+Last updated: 2026-12-21. Tools: 299. Categories: 20. Guides: 7.
 
 ## Legend
 
@@ -84,9 +84,12 @@ Offensive security tools for authorized testing: exploitation frameworks, networ
 - [NodeZero](https://hackingtools.ai/tools/horizon3-nodezero) - NodeZero is a paid autonomous pentesting platform from Horizon3.ai used to find and safely exploit attack paths inside and outside a network for security teams. `Paid` [Website](https://www.horizon3.ai/nodezero)
 - [Nuclei](https://hackingtools.ai/tools/nuclei) - ProjectDiscovery’s template-driven vulnerability scanner for fast, community-powered checks across web apps, APIs, networks and cloud assets. `Open Source` `Free` [Website](https://projectdiscovery.io/nuclei)
 - [OpenAI Daybreak Red Team](https://hackingtools.ai/tools/openai-daybreak-red-team) - OpenAI Daybreak Red Team is an early-access agent platform used to pentest scoped web applications with coordinated agents for authorized security teams. `Paid` [Website](https://openai.com/daybreak/red-team/)
+- [OpenHack](https://hackingtools.ai/tools/openhack) - OpenHack is a freemium, open-source AI pentesting harness used to test web apps and scan source code for developers and security teams with authorization. `Open Source` `Freemium` [Website](https://openhack.com)
 - [Parrot OS](https://hackingtools.ai/tools/parrot-os) - Debian-based open-source security OS from Parrot Security CIC, with Security, Home, HTB and related editions for authorized testing and privacy work. `Open Source` `Free` [Website](https://www.parrotsec.org/)
 - [PentAGI](https://hackingtools.ai/tools/pentagi) - PentAGI is a freemium, open-source, self-hosted system of AI agents used to run autonomous penetration tests against targets you are authorized to test. `Open Source` `Freemium` [Website](https://pentagi.com)
+- [pwndbg](https://hackingtools.ai/tools/pwndbg) - pwndbg is a free, open-source GDB and LLDB plugin used to inspect memory, heaps, and execution state for exploit developers and reverse engineers. `Open Source` `Free` [Website](https://pwndbg.re/)
 - [pwntools](https://hackingtools.ai/tools/pwntools) - pwntools is a free open-source Python framework used to build and test exploits for binary CTF challenges and lab targets for CTF players and researchers. `Open Source` `Free` [Website](https://pwntools.com)
+- [RedAmon](https://hackingtools.ai/tools/redamon) - RedAmon is a free, open-source AI framework used to map attack surfaces and run approval-gated exploitation for pentesters and authorized security teams. `Open Source` `Free` [Website](https://www.redamon.org)
 - [Responder](https://hackingtools.ai/tools/responder) - Responder is a free open-source LLMNR, NBT-NS and MDNS poisoner with rogue auth servers for authorized AD and internal network pentests and labs. `Open Source` `Free` [Website](https://github.com/lgandx/Responder)
 - [Rubeus](https://hackingtools.ai/tools/rubeus) - Rubeus is a free open-source C# Kerberos toolkit from GhostPack for authorized Active Directory assessments and lab abuse-path exercises. `Open Source` `Free` [Website](https://specterops.io/open-source-tools/rubeus/)
 - [RustScan](https://hackingtools.ai/tools/rustscan) - RustScan is a free open-source port scanner used to find open ports quickly and pipe the results into Nmap for authorized testers and operators. `Open Source` `Free` [Website](https://rustscan.github.io/RustScan/)
@@ -108,6 +111,7 @@ Tools and services for gathering information from public sources: internet-wide 
 
 - [Amass](https://hackingtools.ai/tools/amass) - OWASP Amass maps external attack surface by discovering domains, addresses and related assets through open-source intelligence and active techniques. `Open Source` `Free` [Website](https://github.com/owasp-amass/amass)
 - [Censys](https://hackingtools.ai/tools/censys) - Censys maps internet-facing hosts, certificates and services for attack-surface and threat investigations, with a free tier plus credit and enterprise plans. `Freemium` [Website](https://censys.com/)
+- [crt.sh](https://hackingtools.ai/tools/crt-sh) - crt.sh is a free web service used to search Certificate Transparency logs for subdomains and TLS certificates for security teams and researchers. `Free` [Website](https://crt.sh/)
 - [dnsx (ProjectDiscovery)](https://hackingtools.ai/tools/dnsx) - dnsx by ProjectDiscovery is a free DNS toolkit used to resolve, probe, and filter large lists of hostnames for pentesters and recon teams on authorized targets. `Open Source` `Free` [Website](https://docs.projectdiscovery.io/tools/dnsx)
 - [httpx (ProjectDiscovery)](https://hackingtools.ai/tools/httpx) - httpx by ProjectDiscovery is a free HTTP probing toolkit used to check which hosts run live web servers and fingerprint them for recon and bug bounty teams. `Open Source` `Free` [Website](https://docs.projectdiscovery.io/tools/httpx)
 - [Katana (ProjectDiscovery)](https://hackingtools.ai/tools/katana) - Katana by ProjectDiscovery is a free web crawler used to map URLs, endpoints, and JavaScript files on sites for recon teams and authorized bug bounty hunters. `Open Source` `Free` [Website](https://docs.projectdiscovery.io/tools/katana)
@@ -152,6 +156,7 @@ Tools that find, prevent and fix weaknesses in software: static and dynamic test
 - [SonarQube](https://hackingtools.ai/tools/sonarqube) - SonarQube analyses code for bugs, vulnerabilities and code smells across many languages, with a free Community Build and commercial Server or Cloud editions. `Open Source` `Freemium` [Website](https://www.sonarsource.com/products/sonarqube/)
 - [TruffleHog](https://hackingtools.ai/tools/trufflehog) - TruffleHog finds and verifies leaked secrets across git, cloud storage and CI artifacts, with a free open-source scanner and commercial TruffleHog Enterprise. `Open Source` `Freemium` [Website](https://trufflesecurity.com/)
 - [wafw00f](https://hackingtools.ai/tools/wafw00f) - wafw00f is a free WAF fingerprinting tool used to detect which web application firewall sits in front of a site for recon and AppSec testers. `Open Source` `Free` [Website](https://www.enablesecurity.com/)
+- [Wapiti](https://hackingtools.ai/tools/wapiti) - Wapiti is a free, open-source web vulnerability scanner used to crawl apps and test endpoints for injection and configuration flaws for security teams. `Open Source` `Free` [Website](https://wapiti-scanner.github.io/)
 - [ZAP (Zed Attack Proxy)](https://hackingtools.ai/tools/zap) - Open-source web application scanner and intercepting proxy for finding vulnerabilities manually or in automated CI pipelines. `Open Source` `Free` [Website](https://www.zaproxy.org/)
 
 ## Defensive Security & Monitoring
@@ -479,6 +484,7 @@ Honeypots and deception tools used to deploy decoy services and record attacker 
 - [Cybersecurity Learning Platforms With Hands-On Labs](https://hackingtools.ai/guides/cybersecurity-learning-platforms) - Cybersecurity learning platforms give you hosted labs, courses and guided paths, so you can practice hands-on skills without building your own lab.
 - [GitHub Actions Security Tools: Audit and Harden Workflows](https://hackingtools.ai/guides/github-actions-security-tools) - GitHub Actions security tools check the workflow files, runners and repository settings that run your CI, so you can find and fix weak spots before a…
 - [How to Get Into Cybersecurity: A Beginner Roadmap](https://hackingtools.ai/guides/how-to-get-into-cybersecurity) - To get into cybersecurity, learn the fundamentals first (networking, Linux, Windows and basic scripting), pick one starting path such as SOC analyst…
+- [Web Proxy Tools: Burp Suite vs Caido vs ZAP](https://hackingtools.ai/guides/web-proxy-tools) - An intercepting web proxy sits between your browser or API client and a target server so you can inspect, pause, modify, and replay HTTP, HTTPS, and…
 - [What Is Dynamic Weird Machine Programming?](https://hackingtools.ai/guides/what-is-dynamic-weird-machine-programming) - Dynamic weird machine programming is a technique OpenAI described on 15 December 2026, in which a reasoning model stays involved while an exploit runs and…
 
 ## Machine-readable data

@@ -208,10 +208,19 @@
       "url": "https://hackingtools.ai/guides/how-to-get-into-cybersecurity"
     },
     {
+      "date_modified": "2026-12-21T08:33:16.319Z",
+      "description": "An intercepting web proxy sits between your browser or API client and a target server so you can inspect, pause, modify, and replay HTTP, HTTPS, and\u2026",
+      "lastmod": "2026-12-21T08:33:16.319Z",
+      "order": 5,
+      "slug": "web-proxy-tools",
+      "title": "Web Proxy Tools: Burp Suite vs Caido vs ZAP",
+      "url": "https://hackingtools.ai/guides/web-proxy-tools"
+    },
+    {
       "date_modified": "2026-12-16T15:24:14.555Z",
       "description": "Dynamic weird machine programming is a technique OpenAI described on 15 December 2026, in which a reasoning model stays involved while an exploit runs and\u2026",
       "lastmod": "2026-12-16T15:24:14.555Z",
-      "order": 5,
+      "order": 6,
       "slug": "what-is-dynamic-weird-machine-programming",
       "title": "What Is Dynamic Weird Machine Programming?",
       "url": "https://hackingtools.ai/guides/what-is-dynamic-weird-machine-programming"
@@ -1511,6 +1520,28 @@
       ],
       "slug": "crowdstrike",
       "summary": "CrowdStrike Falcon is a cloud-delivered cybersecurity platform focused on endpoint detection, prevention and response for enterprise environments."
+    },
+    {
+      "category": "OSINT & Reconnaissance",
+      "category_slug": "osint",
+      "category_url": "https://hackingtools.ai/categories/osint",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/crt-sh",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "crt.sh",
+      "official_url": "https://crt.sh/",
+      "open_source": null,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Threat Intelligence",
+          "slug": "threat-intelligence",
+          "url": "https://hackingtools.ai/categories/threat-intelligence"
+        }
+      ],
+      "slug": "crt-sh",
+      "summary": "crt.sh is a free web service used to search Certificate Transparency logs for subdomains and TLS certificates for security teams and researchers."
     },
     {
       "category": "Malware Analysis & Reverse Engineering",
@@ -3952,6 +3983,28 @@
       "summary": "Opengrep is a free and open-source SAST engine used to find security issues in source code for application security engineers and developers."
     },
     {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/openhack",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "OpenHack",
+      "official_url": "https://openhack.com",
+      "open_source": true,
+      "pricing": "freemium",
+      "secondary_categories": [
+        {
+          "name": "Application Security",
+          "slug": "application-security",
+          "url": "https://hackingtools.ai/categories/application-security"
+        }
+      ],
+      "slug": "openhack",
+      "summary": "OpenHack is a freemium, open-source AI pentesting harness used to test web apps and scan source code for developers and security teams with authorization."
+    },
+    {
       "category": "Vulnerability Management",
       "category_slug": "vulnerability-management",
       "category_url": "https://hackingtools.ai/categories/vulnerability-management",
@@ -4349,6 +4402,28 @@
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/pwndbg",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "pwndbg",
+      "official_url": "https://pwndbg.re/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Malware Analysis & Reverse Engineering",
+          "slug": "malware-analysis",
+          "url": "https://hackingtools.ai/categories/malware-analysis"
+        }
+      ],
+      "slug": "pwndbg",
+      "summary": "pwndbg is a free, open-source GDB and LLDB plugin used to inspect memory, heaps, and execution state for exploit developers and reverse engineers."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
       "date_modified": "2026-10-10",
       "hackingtools_url": "https://hackingtools.ai/tools/pwntools",
       "last_reviewed": "2026-10-10",
@@ -4524,6 +4599,28 @@
       ],
       "slug": "recorded-future",
       "summary": "Commercial threat intelligence platform that correlates open-web, dark-web and technical signals to help teams prioritize cyber risk."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/redamon",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "RedAmon",
+      "official_url": "https://www.redamon.org",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Application Security",
+          "slug": "application-security",
+          "url": "https://hackingtools.ai/categories/application-security"
+        }
+      ],
+      "slug": "redamon",
+      "summary": "RedAmon is a free, open-source AI framework used to map attack surfaces and run approval-gated exploitation for pentesters and authorized security teams."
     },
     {
       "category": "AI & LLM Security",
@@ -5863,6 +5960,33 @@
       ],
       "slug": "wafw00f",
       "summary": "wafw00f is a free WAF fingerprinting tool used to detect which web application firewall sits in front of a site for recon and AppSec testers."
+    },
+    {
+      "category": "Application Security",
+      "category_slug": "application-security",
+      "category_url": "https://hackingtools.ai/categories/application-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/wapiti",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Wapiti",
+      "official_url": "https://wapiti-scanner.github.io/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Offensive Security & Pentesting",
+          "slug": "offensive-security",
+          "url": "https://hackingtools.ai/categories/offensive-security"
+        },
+        {
+          "name": "Vulnerability Management",
+          "slug": "vulnerability-management",
+          "url": "https://hackingtools.ai/categories/vulnerability-management"
+        }
+      ],
+      "slug": "wapiti",
+      "summary": "Wapiti is a free, open-source web vulnerability scanner used to crawl apps and test endpoints for injection and configuration flaws for security teams."
     },
     {
       "category": "Defensive Security & Monitoring",
