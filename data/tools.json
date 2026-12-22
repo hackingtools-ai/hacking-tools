@@ -2187,6 +2187,28 @@
       "summary": "Flipper Zero is a paid portable multi-tool used to research RFID, NFC, infrared, Sub-GHz, and GPIO targets for hardware and wireless security practitioners."
     },
     {
+      "category": "AI & LLM Security",
+      "category_slug": "ai-llm-security",
+      "category_url": "https://hackingtools.ai/categories/ai-llm-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/formal",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Formal",
+      "official_url": "https://www.formal.ai/",
+      "open_source": null,
+      "pricing": "paid",
+      "secondary_categories": [
+        {
+          "name": "Identity & Access",
+          "slug": "identity-access",
+          "url": "https://hackingtools.ai/categories/identity-access"
+        }
+      ],
+      "slug": "formal",
+      "summary": "Formal is a paid proxy platform used to enforce least-privilege access, inject credentials, and audit actions for security teams governing AI agents and users."
+    },
+    {
       "category": "Web3 & Blockchain Security",
       "category_slug": "web3-blockchain-security",
       "category_url": "https://hackingtools.ai/categories/web3-blockchain-security",
@@ -2983,6 +3005,28 @@
       "summary": "Infisical is a freemium secrets platform used to store, version, and inject secrets for developers and platform teams across apps and infrastructure."
     },
     {
+      "category": "Threat Intelligence",
+      "category_slug": "threat-intelligence",
+      "category_url": "https://hackingtools.ai/categories/threat-intelligence",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/intelowl",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "IntelOwl",
+      "official_url": "https://intelowlproject.github.io/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Malware Analysis & Reverse Engineering",
+          "slug": "malware-analysis",
+          "url": "https://hackingtools.ai/categories/malware-analysis"
+        }
+      ],
+      "slug": "intelowl",
+      "summary": "IntelOwl is a free, open-source platform used to enrich observables and files with threat data from many analyzers in one request for SOC and CTI teams."
+    },
+    {
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
@@ -3377,6 +3421,28 @@
       "secondary_categories": [],
       "slug": "maltego",
       "summary": "Maltego is an OSINT and investigations platform for visual link analysis, with a free Basic Community Edition and paid Entry and Professional plans."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/manticore",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Manticore",
+      "official_url": "https://themanticoreproject.com",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Defensive Security & Monitoring",
+          "slug": "defensive-security",
+          "url": "https://hackingtools.ai/categories/defensive-security"
+        }
+      ],
+      "slug": "manticore",
+      "summary": "Manticore is a free, open-source Go library used to build cross-platform tools that speak Windows network protocols for security researchers and developers."
     },
     {
       "category": "Offensive Security & Pentesting",
@@ -4424,6 +4490,28 @@
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/pwndoc",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "PwnDoc",
+      "official_url": "https://pwndoc.github.io/pwndoc/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Vulnerability Management",
+          "slug": "vulnerability-management",
+          "url": "https://hackingtools.ai/categories/vulnerability-management"
+        }
+      ],
+      "slug": "pwndoc",
+      "summary": "PwnDoc is a free, open-source web application used to write findings, manage vulnerability libraries, and generate DOCX reports for pentest teams."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
       "date_modified": "2026-10-10",
       "hackingtools_url": "https://hackingtools.ai/tools/pwntools",
       "last_reviewed": "2026-10-10",
@@ -4643,6 +4731,28 @@
       ],
       "slug": "redwitness",
       "summary": "RedWitness is a free open-source, self-hosted platform used to red-team LLM apps, RAG pipelines, and agents for security testers and AI teams."
+    },
+    {
+      "category": "Malware Analysis & Reverse Engineering",
+      "category_slug": "malware-analysis",
+      "category_url": "https://hackingtools.ai/categories/malware-analysis",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/remnux",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "REMnux",
+      "official_url": "https://remnux.org/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Digital Forensics & Incident Response",
+          "slug": "digital-forensics-incident-response",
+          "url": "https://hackingtools.ai/categories/digital-forensics-incident-response"
+        }
+      ],
+      "slug": "remnux",
+      "summary": "REMnux is a free, open-source Linux distribution used to reverse-engineer and analyze malicious software for malware analysts and incident responders."
     },
     {
       "category": "Offensive Security & Pentesting",
