@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-21. Tools: 304. Categories: 20. Guides: 7.
+Last updated: 2026-12-21. Tools: 308. Categories: 20. Guides: 7.
 
 ## Legend
 
@@ -135,6 +135,7 @@ Tools that find, prevent and fix weaknesses in software: static and dynamic test
 
 - [0security](https://hackingtools.ai/tools/0security) - 0security is a freemium open-source AI security agent used to find and fix vulnerabilities in code, dependencies, and AI agent configs for AppSec teams. `Open Source` `Freemium` [Website](https://0.security)
 - [Aikido Security](https://hackingtools.ai/tools/aikido-security) - Commercial AppSec platform for SAST, SCA, secrets, cloud posture and DAST, with runtime protection and automated remediation. `Freemium` [Website](https://www.aikido.dev/)
+- [Anthropic OSS Scanner](https://hackingtools.ai/tools/anthropic-oss-scanner) - Anthropic OSS Scanner is a free hosted service used to find vulnerabilities and suggest patches for maintainers of open-source software projects. `Free` [Website](https://red.anthropic.com/oss-scanner/)
 - [Bandit (PyCQA)](https://hackingtools.ai/tools/bandit) - Bandit is a free static analysis tool used to find common security issues in Python source code for Python developers and application security teams. `Open Source` `Free` [Website](https://bandit.readthedocs.io)
 - [BLA (Blind LLM Agents)](https://hackingtools.ai/tools/bla) - BLA (Blind LLM Agents) is a free open-source CLI and MCP server used to protect release artifacts from AI reverse-engineering agents for software authors. `Open Source` `Free` [Website](https://bla.tools)
 - [Burp Suite](https://hackingtools.ai/tools/burp-suite) - Commercial web application security toolkit centred on an intercepting proxy, with a free Community Edition and paid Professional and DAST editions. `Freemium` [Website](https://portswigger.net/burp)
@@ -198,6 +199,7 @@ Hands-on platforms for learning security skills: guided learning paths, lab envi
 - [Cyberbit](https://hackingtools.ai/tools/cyberbit) - Cyberbit is a freemium cyber range platform used to train SOC teams with real-tool exercises, plus a free edition of solo labs for individual learners. `Freemium` [Website](https://www.cyberbit.com/)
 - [CyberDefenders](https://hackingtools.ai/tools/cyberdefenders) - CyberDefenders is a freemium blue team training platform used to practice SOC analysis, digital forensics and threat hunting in cloud labs, for defenders. `Freemium` [Website](https://cyberdefenders.org/)
 - [DVWA (Damn Vulnerable Web Application)](https://hackingtools.ai/tools/dvwa) - DVWA is a free open-source intentionally vulnerable PHP web app used to practice common web attacks at set difficulty levels for students and new testers. `Open Source` `Free` [Website](https://github.com/digininja/DVWA)
+- [GHOSTS](https://hackingtools.ai/tools/ghosts) - GHOSTS is a free, open-source NPC framework used to simulate realistic user activity across cyber ranges for trainers and exercise operators. `Open Source` `Free` [Website](https://cmu-sei.github.io/GHOSTS/)
 - [GOAD (Game of Active Directory)](https://hackingtools.ai/tools/goad) - GOAD is a free Orange Cyberdefense lab that builds a deliberately vulnerable Active Directory network so pentesters can practice common attack techniques. `Open Source` `Free` [Website](https://orange-cyberdefense.github.io/GOAD/)
 - [Hack The Box](https://hackingtools.ai/tools/hack-the-box) - Commercial hands-on cybersecurity training platform with labs, HTB Academy courses and capture-the-flag events for individuals and teams. `Freemium` [Website](https://www.hackthebox.com/)
 - [Hacker101](https://hackingtools.ai/tools/hacker101) - Hacker101 is a free web security class from HackerOne used to learn hacking basics through video lessons and a capture the flag game, for bug bounty beginners. `Free` [Website](https://www.hacker101.com/)
@@ -293,6 +295,7 @@ Sandboxes, disassemblers, debuggers and related tooling for examining suspicious
 - [FLOSS](https://hackingtools.ai/tools/flare-floss) - FLOSS is a free open-source tool from Mandiant's FLARE team used to extract obfuscated strings from malware for analysts and reverse engineers. `Open Source` `Free` [Website](https://github.com/mandiant/flare-floss)
 - [Ghidra](https://hackingtools.ai/tools/ghidra) - NSA open-source software reverse-engineering suite for disassembly, decompilation and binary analysis on many processor architectures. `Open Source` `Free` [Website](https://ghidra-sre.org/)
 - [IDA Pro](https://hackingtools.ai/tools/ida-pro) - IDA Pro is Hex-Rays commercial multi-architecture disassembler and decompiler suite for professional reverse engineering, sold as yearly Pro subscriptions. `Paid` [Website](https://hex-rays.com/ida-pro)
+- [oletools](https://hackingtools.ai/tools/oletools) - oletools is a free, open-source Python toolkit used to inspect suspicious Microsoft Office files and macros for malware analysts and incident responders. `Open Source` `Free` [Website](https://www.decalage.info/python/oletools/)
 - [radare2](https://hackingtools.ai/tools/radare2) - radare2 is a free open-source command-line reverse engineering framework used to disassemble, debug, and patch binaries for malware analysts and CTF players. `Open Source` `Free` [Website](https://www.radare.org)
 - [REA (Reverse Engineer Anything)](https://hackingtools.ai/tools/rea) - REA is an open-source, agent-driven reverse engineering tool used to analyze binaries, Android APKs, and app behavior for security researchers and developers. `Open Source` `Free` [Website](https://rea.tools)
 - [REMnux](https://hackingtools.ai/tools/remnux) - REMnux is a free, open-source Linux distribution used to reverse-engineer and analyze malicious software for malware analysts and incident responders. `Open Source` `Free` [Website](https://remnux.org/)
@@ -454,6 +457,7 @@ Category page: [Adversary Simulation & Purple Teaming](https://hackingtools.ai/c
 Adversary simulation and purple teaming tools for emulating attacker techniques and validating detections for SOC and detection engineering teams.
 
 - [Atomic Red Team](https://hackingtools.ai/tools/atomic-red-team) - Atomic Red Team is a free library of small ATT&CK-mapped tests used to validate detection and response coverage for blue teams and detection engineers. `Open Source` `Free` [Website](https://atomicredteam.io)
+- [Gophish](https://hackingtools.ai/tools/gophish) - Gophish is a free, open-source framework used to run phishing simulations and measure staff awareness for security teams testing their own organizations. `Open Source` `Free` [Website](https://getgophish.com/)
 - [Mythic](https://hackingtools.ai/tools/mythic) - Mythic is a free collaborative command-and-control framework used to run red team and purple team operations with many payload types for authorized assessments. `Open Source` `Free` [Website](https://docs.mythic-c2.net)
 - [Stratus Red Team](https://hackingtools.ai/tools/stratus-red-team) - Stratus Red Team is a free and open-source tool used to detonate cloud attack techniques in live cloud accounts for detection engineers and purple teams. `Open Source` `Free` [Website](https://stratus-red-team.cloud)
 

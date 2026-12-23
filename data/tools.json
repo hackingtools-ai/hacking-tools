@@ -485,6 +485,28 @@
       "summary": "angr is a free binary analysis platform used to explore program behavior with symbolic execution for reverse engineers and vulnerability researchers."
     },
     {
+      "category": "Application Security",
+      "category_slug": "application-security",
+      "category_url": "https://hackingtools.ai/categories/application-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/anthropic-oss-scanner",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Anthropic OSS Scanner",
+      "official_url": "https://red.anthropic.com/oss-scanner/",
+      "open_source": null,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "AI & LLM Security",
+          "slug": "ai-llm-security",
+          "url": "https://hackingtools.ai/categories/ai-llm-security"
+        }
+      ],
+      "slug": "anthropic-oss-scanner",
+      "summary": "Anthropic OSS Scanner is a free hosted service used to find vulnerabilities and suggest patches for maintainers of open-source software projects."
+    },
+    {
       "category": "Malware Analysis & Reverse Engineering",
       "category_slug": "malware-analysis",
       "category_url": "https://hackingtools.ai/categories/malware-analysis",
@@ -2319,6 +2341,28 @@
       "summary": "NSA open-source software reverse-engineering suite for disassembly, decompilation and binary analysis on many processor architectures."
     },
     {
+      "category": "Training & Labs",
+      "category_slug": "training-labs",
+      "category_url": "https://hackingtools.ai/categories/training-labs",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/ghosts",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "GHOSTS",
+      "official_url": "https://cmu-sei.github.io/GHOSTS/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Adversary Simulation & Purple Teaming",
+          "slug": "adversary-simulation-purple-teaming",
+          "url": "https://hackingtools.ai/categories/adversary-simulation-purple-teaming"
+        }
+      ],
+      "slug": "ghosts",
+      "summary": "GHOSTS is a free, open-source NPC framework used to simulate realistic user activity across cyber ranges for trainers and exercise operators."
+    },
+    {
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
@@ -2443,6 +2487,28 @@
       ],
       "slug": "gobuster",
       "summary": "Fast open-source Go tool for directory, DNS, virtual-host and cloud-bucket brute-forcing during authorized web and infrastructure assessments."
+    },
+    {
+      "category": "Adversary Simulation & Purple Teaming",
+      "category_slug": "adversary-simulation-purple-teaming",
+      "category_url": "https://hackingtools.ai/categories/adversary-simulation-purple-teaming",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/gophish",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Gophish",
+      "official_url": "https://getgophish.com/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Training & Labs",
+          "slug": "training-labs",
+          "url": "https://hackingtools.ai/categories/training-labs"
+        }
+      ],
+      "slug": "gophish",
+      "summary": "Gophish is a free, open-source framework used to run phishing simulations and measure staff awareness for security teams testing their own organizations."
     },
     {
       "category": "Application Security",
@@ -3971,6 +4037,28 @@
       "secondary_categories": [],
       "slug": "okta",
       "summary": "Cloud identity and access platform for workforce and customer SSO, MFA, lifecycle management and related IAM controls."
+    },
+    {
+      "category": "Malware Analysis & Reverse Engineering",
+      "category_slug": "malware-analysis",
+      "category_url": "https://hackingtools.ai/categories/malware-analysis",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/oletools",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "oletools",
+      "official_url": "https://www.decalage.info/python/oletools/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Digital Forensics & Incident Response",
+          "slug": "digital-forensics-incident-response",
+          "url": "https://hackingtools.ai/categories/digital-forensics-incident-response"
+        }
+      ],
+      "slug": "oletools",
+      "summary": "oletools is a free, open-source Python toolkit used to inspect suspicious Microsoft Office files and macros for malware analysts and incident responders."
     },
     {
       "category": "Offensive Security & Pentesting",
