@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-21. Tools: 308. Categories: 20. Guides: 7.
+Last updated: 2026-12-21. Tools: 313. Categories: 20. Guides: 7.
 
 ## Legend
 
@@ -300,6 +300,7 @@ Sandboxes, disassemblers, debuggers and related tooling for examining suspicious
 - [REA (Reverse Engineer Anything)](https://hackingtools.ai/tools/rea) - REA is an open-source, agent-driven reverse engineering tool used to analyze binaries, Android APKs, and app behavior for security researchers and developers. `Open Source` `Free` [Website](https://rea.tools)
 - [REMnux](https://hackingtools.ai/tools/remnux) - REMnux is a free, open-source Linux distribution used to reverse-engineer and analyze malicious software for malware analysts and incident responders. `Open Source` `Free` [Website](https://remnux.org/)
 - [Rizin](https://hackingtools.ai/tools/rizin) - Rizin is a free reverse engineering framework used to disassemble, debug, and analyze binaries from the command line for malware analysts and researchers. `Open Source` `Free` [Website](https://rizin.re)
+- [ROPgadget](https://hackingtools.ai/tools/ropgadget) - ROPgadget is a free, open-source command-line tool used to find ROP, JOP, and syscall gadgets in compiled binaries for reverse engineers and exploit developers. `Open Source` `Free` [Website](https://github.com/JonathanSalwan/ROPgadget)
 - [VirusTotal](https://hackingtools.ai/tools/virustotal) - Online multi-engine scanner for analyzing files, URLs, domains and IPs for malware signals, with free public and paid tiers. `Freemium` [Website](https://www.virustotal.com/)
 - [x64dbg](https://hackingtools.ai/tools/x64dbg) - x64dbg is a free open-source Windows debugger used to step through executables and DLLs without source code for malware analysts and reverse engineers. `Open Source` `Free` [Website](https://x64dbg.com)
 - [YARA](https://hackingtools.ai/tools/yara) - YARA is a pattern-matching tool used to identify and classify malware samples for malware researchers, and it is free under the BSD 3-Clause license. `Open Source` `Free` [Website](https://virustotal.github.io/yara/)
@@ -350,6 +351,7 @@ AI & LLM Security tools red-team, test, and guard generative AI models, LLM apps
 - [HOL Guard](https://hackingtools.ai/tools/hol-guard) - HOL Guard is a freemium, open-source runtime used to review risky AI coding-agent actions on a local machine for developers and security teams. `Open Source` `Freemium` [Website](https://hol.org/guard)
 - [iFixAi](https://hackingtools.ai/tools/ifixai) - iFixAi is a freemium open-source auditor used to test AI agents in a simulation of their business for security, engineering, and assurance teams. `Open Source` `Freemium` [Website](https://www.ifixai.ai)
 - [NeMo Guardrails](https://hackingtools.ai/tools/nemo-guardrails) - NeMo Guardrails is a free open-source NVIDIA toolkit used to add programmable safety rails to LLM chat apps for AI engineers and security teams. `Open Source` `Free` [Website](https://docs.nvidia.com/nemo/guardrails/latest/index.html)
+- [NVIDIA NemoClaw](https://hackingtools.ai/tools/nvidia-nemoclaw) - NVIDIA NemoClaw is a free, open-source CLI and Rust SDK used to configure and deploy sandboxed AI agents from YAML for security and platform teams. `Open Source` `Free` [Website](https://docs.nvidia.com/nemoclaw/)
 - [NVIDIA OpenShell](https://hackingtools.ai/tools/nvidia-openshell) - OpenShell is a free open-source runtime used to sandbox autonomous AI agents under declared access policies for security and platform teams. `Open Source` `Free` [Website](https://docs.nvidia.com/openshell/latest/)
 - [Promptfoo](https://hackingtools.ai/tools/promptfoo) - Promptfoo is a freemium open-source CLI and library used to evaluate and red-team LLM applications and agents for developers and security teams. `Open Source` `Freemium` [Website](https://www.promptfoo.dev/)
 - [PyRIT](https://hackingtools.ai/tools/pyrit) - PyRIT is a free open-source AI red-teaming framework used to identify risks in generative AI systems for security professionals and engineers. `Open Source` `Free` [Website](https://microsoft.github.io/PyRIT/)
@@ -392,8 +394,10 @@ Wireless security tools for monitoring, auditing, and testing Wi-Fi, Bluetooth, 
 
 - [Aircrack-ng](https://hackingtools.ai/tools/aircrack-ng) - Aircrack-ng is a free open-source Wi-Fi security suite used to capture traffic and test WEP and WPA keys for authorized testers auditing wireless networks. `Open Source` `Free` [Website](https://www.aircrack-ng.org/)
 - [airgeddon](https://hackingtools.ai/tools/airgeddon) - airgeddon is a free open-source Bash script used to audit Wi-Fi networks, capture handshakes, and test access points for authorized wireless testers on Linux. `Open Source` `Free` [Website](https://airgeddon.pro/)
+- [ESP32 Marauder](https://hackingtools.ai/tools/esp32-marauder) - ESP32 Marauder is a free, open-source firmware suite used to scan, capture, and test Wi-Fi and Bluetooth signals on ESP32 boards for wireless security testers. `Open Source` `Free` [Website](https://justcallmekokollc.com)
 - [hcxtools](https://hackingtools.ai/tools/hcxtools) - hcxtools is a free open-source suite of Linux tools used to convert Wi-Fi capture files into hashes for password recovery tools for wireless testers. `Open Source` `Free` [Website](https://github.com/ZerBea/hcxtools)
 - [Kismet](https://hackingtools.ai/tools/kismet) - Kismet is a free open-source wireless sniffer and WIDS used to detect Wi-Fi, Bluetooth, and RF devices for network defenders and authorized testers. `Open Source` `Free` [Website](https://www.kismetwireless.net/)
+- [WiFi Pineapple](https://hackingtools.ai/tools/wifi-pineapple) - WiFi Pineapple is a paid family of Hak5 hardware used to audit Wi-Fi networks and test rogue access point exposure for authorized wireless security testers. `Paid` [Website](https://shop.hak5.org/products/wifi-pineapple)
 
 ## Web3 & Blockchain Security
 
@@ -457,6 +461,7 @@ Category page: [Adversary Simulation & Purple Teaming](https://hackingtools.ai/c
 Adversary simulation and purple teaming tools for emulating attacker techniques and validating detections for SOC and detection engineering teams.
 
 - [Atomic Red Team](https://hackingtools.ai/tools/atomic-red-team) - Atomic Red Team is a free library of small ATT&CK-mapped tests used to validate detection and response coverage for blue teams and detection engineers. `Open Source` `Free` [Website](https://atomicredteam.io)
+- [Empire](https://hackingtools.ai/tools/empire) - Empire is a free, open-source post-exploitation framework used to run adversary emulation and red team operations for authorized security testers. `Open Source` `Free` [Website](https://bc-security.gitbook.io/empire-wiki)
 - [Gophish](https://hackingtools.ai/tools/gophish) - Gophish is a free, open-source framework used to run phishing simulations and measure staff awareness for security teams testing their own organizations. `Open Source` `Free` [Website](https://getgophish.com/)
 - [Mythic](https://hackingtools.ai/tools/mythic) - Mythic is a free collaborative command-and-control framework used to run red team and purple team operations with many payload types for authorized assessments. `Open Source` `Free` [Website](https://docs.mythic-c2.net)
 - [Stratus Red Team](https://hackingtools.ai/tools/stratus-red-team) - Stratus Red Team is a free and open-source tool used to detonate cloud attack techniques in live cloud accounts for detection engineers and purple teams. `Open Source` `Free` [Website](https://stratus-red-team.cloud)

@@ -2013,6 +2013,28 @@
       "summary": "EMBA is an open-source firmware analyzer used to extract firmware, find vulnerabilities, and build SBOMs for penetration testers and product security teams."
     },
     {
+      "category": "Adversary Simulation & Purple Teaming",
+      "category_slug": "adversary-simulation-purple-teaming",
+      "category_url": "https://hackingtools.ai/categories/adversary-simulation-purple-teaming",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/empire",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Empire",
+      "official_url": "https://bc-security.gitbook.io/empire-wiki",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Offensive Security & Pentesting",
+          "slug": "offensive-security",
+          "url": "https://hackingtools.ai/categories/offensive-security"
+        }
+      ],
+      "slug": "empire",
+      "summary": "Empire is a free, open-source post-exploitation framework used to run adversary emulation and red team operations for authorized security testers."
+    },
+    {
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
@@ -2027,6 +2049,28 @@
       "secondary_categories": [],
       "slug": "enum4linux-ng",
       "summary": "enum4linux-ng is a free open-source Python enumeration tool used to gather users, shares, and policy data from Windows and Samba hosts for pentesters."
+    },
+    {
+      "category": "Wireless Security",
+      "category_slug": "wireless-security",
+      "category_url": "https://hackingtools.ai/categories/wireless-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/esp32-marauder",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "ESP32 Marauder",
+      "official_url": "https://justcallmekokollc.com",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Hardware & IoT Security",
+          "slug": "hardware-iot-security",
+          "url": "https://hackingtools.ai/categories/hardware-iot-security"
+        }
+      ],
+      "slug": "esp32-marauder",
+      "summary": "ESP32 Marauder is a free, open-source firmware suite used to scan, capture, and test Wi-Fi and Bluetooth signals on ESP32 boards for wireless security testers."
     },
     {
       "category": "Offensive Security & Pentesting",
@@ -3967,6 +4011,28 @@
       "category_slug": "ai-llm-security",
       "category_url": "https://hackingtools.ai/categories/ai-llm-security",
       "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/nvidia-nemoclaw",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "NVIDIA NemoClaw",
+      "official_url": "https://docs.nvidia.com/nemoclaw/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Defensive Security & Monitoring",
+          "slug": "defensive-security",
+          "url": "https://hackingtools.ai/categories/defensive-security"
+        }
+      ],
+      "slug": "nvidia-nemoclaw",
+      "summary": "NVIDIA NemoClaw is a free, open-source CLI and Rust SDK used to configure and deploy sandboxed AI agents from YAML for security and platform teams."
+    },
+    {
+      "category": "AI & LLM Security",
+      "category_slug": "ai-llm-security",
+      "category_url": "https://hackingtools.ai/categories/ai-llm-security",
+      "date_modified": null,
       "hackingtools_url": "https://hackingtools.ai/tools/nvidia-openshell",
       "last_reviewed": null,
       "lastmod": null,
@@ -4889,6 +4955,28 @@
       "secondary_categories": [],
       "slug": "rizin",
       "summary": "Rizin is a free reverse engineering framework used to disassemble, debug, and analyze binaries from the command line for malware analysts and researchers."
+    },
+    {
+      "category": "Malware Analysis & Reverse Engineering",
+      "category_slug": "malware-analysis",
+      "category_url": "https://hackingtools.ai/categories/malware-analysis",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/ropgadget",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "ROPgadget",
+      "official_url": "https://github.com/JonathanSalwan/ROPgadget",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Offensive Security & Pentesting",
+          "slug": "offensive-security",
+          "url": "https://hackingtools.ai/categories/offensive-security"
+        }
+      ],
+      "slug": "ropgadget",
+      "summary": "ROPgadget is a free, open-source command-line tool used to find ROP, JOP, and syscall gadgets in compiled binaries for reverse engineers and exploit developers."
     },
     {
       "category": "Offensive Security & Pentesting",
@@ -6239,6 +6327,28 @@
       ],
       "slug": "whatweb",
       "summary": "WhatWeb is a free web scanner used to identify technologies, frameworks, and plugins on websites for recon and application security practitioners."
+    },
+    {
+      "category": "Wireless Security",
+      "category_slug": "wireless-security",
+      "category_url": "https://hackingtools.ai/categories/wireless-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/wifi-pineapple",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "WiFi Pineapple",
+      "official_url": "https://shop.hak5.org/products/wifi-pineapple",
+      "open_source": null,
+      "pricing": "paid",
+      "secondary_categories": [
+        {
+          "name": "Hardware & IoT Security",
+          "slug": "hardware-iot-security",
+          "url": "https://hackingtools.ai/categories/hardware-iot-security"
+        }
+      ],
+      "slug": "wifi-pineapple",
+      "summary": "WiFi Pineapple is a paid family of Hak5 hardware used to audit Wi-Fi networks and test rogue access point exposure for authorized wireless security testers."
     },
     {
       "category": "Network Security & Monitoring",
