@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-21. Tools: 313. Categories: 20. Guides: 7.
+Last updated: 2026-12-21. Tools: 317. Categories: 20. Guides: 7.
 
 ## Legend
 
@@ -45,6 +45,7 @@ Category page: [Offensive Security & Pentesting](https://hackingtools.ai/categor
 Offensive security tools for authorized testing: exploitation frameworks, network scanning, password auditing, pentest distros and AI pentest agents.
 
 - [Armadin](https://hackingtools.ai/tools/armadin) - Armadin is a paid AI offensive security platform used to find and validate real attack paths across an enterprise with autonomous agents for security teams. `Paid` [Website](https://www.armadin.com)
+- [BeEF](https://hackingtools.ai/tools/beef) - BeEF is a free, open-source penetration testing framework used to assess client-side security through hooked web browsers for authorized security testers. `Open Source` `Free` [Website](https://beefproject.com)
 - [Bettercap](https://hackingtools.ai/tools/bettercap) - Bettercap is a free open-source network attack framework used to run recon and MITM tests on Wi-Fi, BLE, and IP networks for authorized security testers. `Open Source` `Free` [Website](https://www.bettercap.org/)
 - [BloodHound](https://hackingtools.ai/tools/bloodhound) - SpecterOps graph tool that maps Active Directory and Entra ID attack paths so testers can find and validate identity privilege paths in authorized assessments. `Open Source` `Free` [Website](https://bloodhound.specterops.io/)
 - [Caldera](https://hackingtools.ai/tools/caldera) - Caldera is a free automated adversary emulation platform used to run ATT&CK-based security tests for red teams and defenders validating their controls. `Open Source` `Free` [Website](https://caldera.apache.org)
@@ -124,7 +125,9 @@ Tools and services for gathering information from public sources: internet-wide 
 - [Shodan](https://hackingtools.ai/tools/shodan) - Commercial search engine for internet-connected devices and services, used to research exposure and monitor an organization’s attack surface. `Freemium` [Website](https://www.shodan.io/)
 - [SpiderFoot](https://hackingtools.ai/tools/spiderfoot) - SpiderFoot is a free, open-source OSINT automation tool used to map domains, IPs, emails and exposed assets for security teams and threat intel analysts. `Open Source` `Free` [Website](https://github.com/smicallef/spiderfoot)
 - [subfinder](https://hackingtools.ai/tools/subfinder) - subfinder is a free passive subdomain discovery tool used to enumerate valid subdomains from online sources for bug bounty hunters and recon teams. `Open Source` `Free` [Website](https://projectdiscovery.io)
+- [Sublist3r](https://hackingtools.ai/tools/sublist3r) - Sublist3r is a free, open-source Python tool used to enumerate subdomains of a target domain through search engines and OSINT sources for penetration testers. `Open Source` `Free` [Website](https://github.com/aboul3la/Sublist3r)
 - [theHarvester](https://hackingtools.ai/tools/theharvester) - theHarvester is a free open-source OSINT tool that gathers emails, subdomains, hosts and related public data about a domain from many online sources. `Open Source` `Free` [Website](https://github.com/laramies/theHarvester)
+- [TorBot](https://hackingtools.ai/tools/torbot) - TorBot is a free, open-source dark web OSINT crawler used to map .onion sites over Tor and chart their link relationships for investigators and analysts. `Open Source` `Free` [Website](https://owasp.org/projects/torbot)
 - [WhatWeb](https://hackingtools.ai/tools/whatweb) - WhatWeb is a free web scanner used to identify technologies, frameworks, and plugins on websites for recon and application security practitioners. `Open Source` `Free` [Website](https://www.morningstarsecurity.com/research/whatweb)
 
 ## Application Security
@@ -358,6 +361,7 @@ AI & LLM Security tools red-team, test, and guard generative AI models, LLM apps
 - [RawTrail](https://hackingtools.ai/tools/rawtrail) - RawTrail is a free, open-source macOS tool that records what AI coding agents like Claude Code actually run and guards SSH and cloud credentials. `Open Source` `Free` [Website](https://rawtrail.io)
 - [RedWitness](https://hackingtools.ai/tools/redwitness) - RedWitness is a free open-source, self-hosted platform used to red-team LLM apps, RAG pipelines, and agents for security testers and AI teams. `Open Source` `Free` [Website](https://github.com/capture0x/redwitness)
 - [SkillSpector](https://hackingtools.ai/tools/skillspector) - SkillSpector is an open-source security scanner used to check AI agent skills for prompt injection, data exfiltration, and supply chain risks for developers. `Open Source` `Free` [Website](https://docs.nvidia.com/skills/scanning-agent-skills)
+- [smolvm](https://hackingtools.ai/tools/smolvm) - smolvm is a free, open-source microVM runtime used to run AI agents and untrusted code inside isolated Linux virtual machines for security and platform teams. `Open Source` `Free` [Website](https://smolmachines.com)
 - [Snyk Agent Scan](https://hackingtools.ai/tools/snyk-agent-scan) - Snyk Agent Scan is a free open-source CLI used to discover and scan AI agents, MCP servers, and agent skills for security and engineering teams. `Open Source` `Free` [Website](https://pypi.org/project/snyk-agent-scan/)
 - [Trace Computing](https://hackingtools.ai/tools/trace-computing) - Trace Computing is a paid early-access platform used to detect and investigate AI agent activity in cloud clusters for security and platform teams. `Paid` [Website](https://www.tracecomputing.ai/)
 - [VASO](https://hackingtools.ai/tools/vaso) - VASO is a free open-source static scanner from VULNEX that checks AI agent and MCP server setups for misconfigurations, secrets, and malicious code. `Open Source` `Free` [Website](https://www.vulnex.ai/)

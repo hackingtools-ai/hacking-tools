@@ -699,6 +699,28 @@
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/beef",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "BeEF",
+      "official_url": "https://beefproject.com",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Application Security",
+          "slug": "application-security",
+          "url": "https://hackingtools.ai/categories/application-security"
+        }
+      ],
+      "slug": "beef",
+      "summary": "BeEF is a free, open-source penetration testing framework used to assess client-side security through hooked web browsers for authorized security testers."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
       "date_modified": "2026-10-06",
       "hackingtools_url": "https://hackingtools.ai/tools/bettercap",
       "last_reviewed": "2026-10-06",
@@ -5361,6 +5383,28 @@
       "summary": "Sliver is a free open-source command and control framework used to run adversary emulation and red team operations for authorized security testers."
     },
     {
+      "category": "AI & LLM Security",
+      "category_slug": "ai-llm-security",
+      "category_url": "https://hackingtools.ai/categories/ai-llm-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/smolvm",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "smolvm",
+      "official_url": "https://smolmachines.com",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Defensive Security & Monitoring",
+          "slug": "defensive-security",
+          "url": "https://hackingtools.ai/categories/defensive-security"
+        }
+      ],
+      "slug": "smolvm",
+      "summary": "smolvm is a free, open-source microVM runtime used to run AI agents and untrusted code inside isolated Linux virtual machines for security and platform teams."
+    },
+    {
       "category": "Network Security & Monitoring",
       "category_slug": "network-security-monitoring",
       "category_url": "https://hackingtools.ai/categories/network-security-monitoring",
@@ -5603,6 +5647,28 @@
       "secondary_categories": [],
       "slug": "subfinder",
       "summary": "subfinder is a free passive subdomain discovery tool used to enumerate valid subdomains from online sources for bug bounty hunters and recon teams."
+    },
+    {
+      "category": "OSINT & Reconnaissance",
+      "category_slug": "osint",
+      "category_url": "https://hackingtools.ai/categories/osint",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/sublist3r",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Sublist3r",
+      "official_url": "https://github.com/aboul3la/Sublist3r",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Offensive Security & Pentesting",
+          "slug": "offensive-security",
+          "url": "https://hackingtools.ai/categories/offensive-security"
+        }
+      ],
+      "slug": "sublist3r",
+      "summary": "Sublist3r is a free, open-source Python tool used to enumerate subdomains of a target domain through search engines and OSINT sources for penetration testers."
     },
     {
       "category": "Network Security & Monitoring",
@@ -5853,6 +5919,28 @@
       "secondary_categories": [],
       "slug": "timesketch",
       "summary": "Timesketch is a free, open-source collaborative incident timeline tool used to organize, search, and annotate forensic timelines for DFIR teams."
+    },
+    {
+      "category": "OSINT & Reconnaissance",
+      "category_slug": "osint",
+      "category_url": "https://hackingtools.ai/categories/osint",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/torbot",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "TorBot",
+      "official_url": "https://owasp.org/projects/torbot",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Threat Intelligence",
+          "slug": "threat-intelligence",
+          "url": "https://hackingtools.ai/categories/threat-intelligence"
+        }
+      ],
+      "slug": "torbot",
+      "summary": "TorBot is a free, open-source dark web OSINT crawler used to map .onion sites over Tor and chart their link relationships for investigators and analysts."
     },
     {
       "category": "AI & LLM Security",
