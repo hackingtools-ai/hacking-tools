@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-21. Tools: 317. Categories: 20. Guides: 7.
+Last updated: 2026-12-21. Tools: 319. Categories: 20. Guides: 7.
 
 ## Legend
 
@@ -59,6 +59,7 @@ Offensive security tools for authorized testing: exploitation frameworks, networ
 - [Decepticon](https://hackingtools.ai/tools/decepticon) - Decepticon is a freemium, open-source autonomous red team agent used to run authorized red team engagements across the kill chain for security teams. `Open Source` `Freemium` [Website](https://decepticon.red)
 - [enum4linux-ng](https://hackingtools.ai/tools/enum4linux-ng) - enum4linux-ng is a free open-source Python enumeration tool used to gather users, shares, and policy data from Windows and Samba hosts for pentesters. `Open Source` `Free` [Website](https://github.com/cddmp/enum4linux-ng)
 - [Evil-WinRM](https://hackingtools.ai/tools/evil-winrm) - Evil-WinRM is a free open-source WinRM shell for authorized Windows and Active Directory penetration tests and lab assessments. `Open Source` `Free` [Website](https://github.com/Hackplayers/evil-winrm)
+- [Evilginx2](https://hackingtools.ai/tools/evilginx2) - Evilginx2 is a free, open-source adversary-in-the-middle framework used to test defenses against phishing that steals credentials and sessions for red teams. `Open Source` `Free` [Website](https://help.evilginx.com/community)
 - [Exploit-DB](https://hackingtools.ai/tools/exploit-db) - Exploit-DB is a free public archive of exploits, proof of concept code and shellcode used to research known vulnerabilities for pentesters and researchers. `Free` [Website](https://www.exploit-db.com)
 - [Feroxbuster](https://hackingtools.ai/tools/feroxbuster) - Feroxbuster is a free open-source Rust content-discovery tool for recursive web enumeration in authorized assessments and HTB-style labs. `Open Source` `Free` [Website](https://github.com/epi052/feroxbuster)
 - [ffuf](https://hackingtools.ai/tools/ffuf) - Fast open-source web fuzzer written in Go for directory, virtual-host and parameter discovery during authorized web assessments. `Open Source` `Free` [Website](https://github.com/ffuf/ffuf)
@@ -99,6 +100,7 @@ Offensive security tools for authorized testing: exploitation frameworks, networ
 - [Sapper](https://hackingtools.ai/tools/sapper) - Sapper is an open-source multi-agent pentest orchestrator where an AI commander directs worker agents that use Kali tools in authorized labs and CTFs. `Open Source` `Free` [Website](https://github.com/N1nEmAn/sapper-v2)
 - [Shannon](https://hackingtools.ai/tools/shannon) - Shannon is a freemium AI pentester used to read web app source code and run real exploits that prove its findings for AppSec and pentest teams. `Open Source` `Freemium` [Website](https://keygraph.io)
 - [Sliver](https://hackingtools.ai/tools/sliver) - Sliver is a free open-source command and control framework used to run adversary emulation and red team operations for authorized security testers. `Open Source` `Free` [Website](https://sliver.sh)
+- [Social-Engineer Toolkit (SET)](https://hackingtools.ai/tools/social-engineer-toolkit) - Social-Engineer Toolkit (SET) is a free, open-source framework used to run authorized social-engineering assessments for penetration testers and red teams. `Open Source` `Free` [Website](https://trustedsec.com/resources/tools/the-social-engineer-toolkit-set)
 - [sqlmap](https://hackingtools.ai/tools/sqlmap) - Open-source tool that automates detection and exploitation of SQL injection flaws and related database takeover techniques for authorized testing. `Open Source` `Free` [Website](https://sqlmap.org/)
 - [Strix](https://hackingtools.ai/tools/strix) - Open-source AI penetration-testing agents for apps and APIs, validating findings with PoCs plus an optional managed cloud. `Open Source` `Freemium` [Website](https://www.strix.ai/)
 - [Tenzai](https://hackingtools.ai/tools/tenzai) - Commercial agentic AI penetration-testing platform that runs continuous, end-to-end application tests with reproducible exploit evidence for enterprises. `Paid` [Website](https://www.tenzai.com/)

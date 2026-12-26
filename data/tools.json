@@ -2114,6 +2114,28 @@
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/evilginx2",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Evilginx2",
+      "official_url": "https://help.evilginx.com/community",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Adversary Simulation & Purple Teaming",
+          "slug": "adversary-simulation-purple-teaming",
+          "url": "https://hackingtools.ai/categories/adversary-simulation-purple-teaming"
+        }
+      ],
+      "slug": "evilginx2",
+      "summary": "Evilginx2 is a free, open-source adversary-in-the-middle framework used to test defenses against phishing that steals credentials and sessions for red teams."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
       "date_modified": "2026-12-19",
       "hackingtools_url": "https://hackingtools.ai/tools/exploit-db",
       "last_reviewed": "2026-12-19",
@@ -5485,6 +5507,28 @@
       ],
       "slug": "so-crates",
       "summary": "SO-CRATES is a free open-source web app used to analyze PCAPs, logs, emails, and binaries in one local container for DFIR analysts and SOC teams."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/social-engineer-toolkit",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Social-Engineer Toolkit (SET)",
+      "official_url": "https://trustedsec.com/resources/tools/the-social-engineer-toolkit-set",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Adversary Simulation & Purple Teaming",
+          "slug": "adversary-simulation-purple-teaming",
+          "url": "https://hackingtools.ai/categories/adversary-simulation-purple-teaming"
+        }
+      ],
+      "slug": "social-engineer-toolkit",
+      "summary": "Social-Engineer Toolkit (SET) is a free, open-source framework used to run authorized social-engineering assessments for penetration testers and red teams."
     },
     {
       "category": "Application Security",
