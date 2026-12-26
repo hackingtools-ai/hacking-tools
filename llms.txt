@@ -9,6 +9,7 @@ This repository publishes a generated GitHub list and a machine-readable catalog
 - [README.md](https://github.com/hackingtools-ai/hacking-tools/blob/main/README.md): Human-readable curated list grouped by category, with one-sentence summaries, official website links, and pricing or open source labels when those labels are published on hackingtools.ai.
 - [data/tools.json](https://github.com/hackingtools-ai/hacking-tools/blob/main/data/tools.json): Machine-readable catalog of tools, categories, and guides, including names, slugs, URLs, summaries, and review dates.
 - [hackingtools.ai llms.txt](https://hackingtools.ai/llms.txt): Site-level overview of hackingtools.ai categories and guides.
+- [hackingtools.ai brief](https://hackingtools.ai/newsletter): Weekly cybersecurity newsletter covering newly added tools, notable security news, and practical guides.
 
 ## Notes
 

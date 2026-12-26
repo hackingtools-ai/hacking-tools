@@ -2,6 +2,8 @@
 
 This is a curated list of hacking tools, cybersecurity tools, and penetration testing tools published on [hackingtools.ai](https://hackingtools.ai). Each entry links to the catalog page and the official website, and includes a one-sentence summary taken from the published listing.
 
+The weekly [hackingtools.ai brief](https://hackingtools.ai/newsletter) covers newly added tools, notable security news, and practical guides. It is sent every Tuesday.
+
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
 Last updated: 2026-12-21. Tools: 319. Categories: 20. Guides: 7.
@@ -512,6 +514,7 @@ Honeypots and deception tools used to deploy decoy services and record attacker 
 - [`data/tools.json`](data/tools.json): names, slugs, categories, summaries, official URLs, and published pricing or open source flags.
 - [`llms.txt`](llms.txt): short machine-oriented summary of this repository.
 - [hackingtools.ai llms.txt](https://hackingtools.ai/llms.txt): site-level overview of categories and guides.
+- [hackingtools.ai brief](https://hackingtools.ai/newsletter): weekly cybersecurity newsletter covering newly added tools, notable security news, and practical guides.
 
 ## Contributing
 

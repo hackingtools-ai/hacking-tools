@@ -175,6 +175,8 @@ def main() -> int:
         for section in required_sections:
             if section not in readme:
                 errors.append(f"README.md is missing section {section}")
+        if "https://hackingtools.ai/newsletter" not in readme:
+            errors.append("README.md is missing the newsletter link")
 
     extra_docs = [
         ROOT / "CONTRIBUTING.md",
