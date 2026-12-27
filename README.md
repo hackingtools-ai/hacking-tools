@@ -143,7 +143,7 @@ Tools that find, prevent and fix weaknesses in software: static and dynamic test
 - [Anthropic OSS Scanner](https://hackingtools.ai/tools/anthropic-oss-scanner) - Anthropic OSS Scanner is a free hosted service used to find vulnerabilities and suggest patches for maintainers of open-source software projects. `Free` [Website](https://red.anthropic.com/oss-scanner/)
 - [Bandit (PyCQA)](https://hackingtools.ai/tools/bandit) - Bandit is a free static analysis tool used to find common security issues in Python source code for Python developers and application security teams. `Open Source` `Free` [Website](https://bandit.readthedocs.io)
 - [BLA (Blind LLM Agents)](https://hackingtools.ai/tools/bla) - BLA (Blind LLM Agents) is a free open-source CLI and MCP server used to protect release artifacts from AI reverse-engineering agents for software authors. `Open Source` `Free` [Website](https://bla.tools)
-- [Burp Suite](https://hackingtools.ai/tools/burp-suite) - Commercial web application security toolkit centred on an intercepting proxy, with a free Community Edition and paid Professional and DAST editions. `Freemium` [Website](https://portswigger.net/burp)
+- [Burp Suite](https://hackingtools.ai/tools/burp-suite) - Commercial web application security toolkit centered on an intercepting proxy, with a free Community Edition and paid Professional and DAST editions. `Freemium` [Website](https://portswigger.net/burp)
 - [Caido](https://hackingtools.ai/tools/caido) - Caido is a freemium web security auditing toolkit used to intercept, replay, and automate HTTP traffic for web pentesters and application security engineers. `Freemium` [Website](https://caido.io)
 - [Cloudflare](https://hackingtools.ai/tools/cloudflare) - Cloudflare is a global connectivity and security cloud offering CDN, WAF, DDoS protection and Zero Trust access on one network edge. `Freemium` [Website](https://www.cloudflare.com/)
 - [CodeQL](https://hackingtools.ai/tools/codeql) - CodeQL is a freemium static analysis engine used to query source code as a database for security bugs for developers and application security teams. `Freemium` [Website](https://github.com/github/codeql)
@@ -161,7 +161,7 @@ Tools that find, prevent and fix weaknesses in software: static and dynamic test
 - [Patchstack](https://hackingtools.ai/tools/patchstack) - Patchstack is a freemium security platform used to monitor vulnerabilities and block exploits for WordPress site owners, agencies, and plugin developers. `Freemium` [Website](https://patchstack.com)
 - [Semgrep](https://hackingtools.ai/tools/semgrep) - Semgrep is a fast, open-source static analysis engine that finds bugs and security issues in code with pattern rules and ready-made rule packs. `Open Source` `Freemium` [Website](https://semgrep.dev/)
 - [Snyk](https://hackingtools.ai/tools/snyk) - Developer security platform for finding and fixing issues in application code, open-source dependencies, containers and infrastructure as code. `Freemium` [Website](https://snyk.io/)
-- [SonarQube](https://hackingtools.ai/tools/sonarqube) - SonarQube analyses code for bugs, vulnerabilities and code smells across many languages, with a free Community Build and commercial Server or Cloud editions. `Open Source` `Freemium` [Website](https://www.sonarsource.com/products/sonarqube/)
+- [SonarQube](https://hackingtools.ai/tools/sonarqube) - SonarQube analyzes code for bugs, vulnerabilities and code smells across many languages, with a free Community Build and commercial Server or Cloud editions. `Open Source` `Freemium` [Website](https://www.sonarsource.com/products/sonarqube/)
 - [TruffleHog](https://hackingtools.ai/tools/trufflehog) - TruffleHog finds and verifies leaked secrets across git, cloud storage and CI artifacts, with a free open-source scanner and commercial TruffleHog Enterprise. `Open Source` `Freemium` [Website](https://trufflesecurity.com/)
 - [wafw00f](https://hackingtools.ai/tools/wafw00f) - wafw00f is a free WAF fingerprinting tool used to detect which web application firewall sits in front of a site for recon and AppSec testers. `Open Source` `Free` [Website](https://www.enablesecurity.com/)
 - [Wapiti](https://hackingtools.ai/tools/wapiti) - Wapiti is a free, open-source web vulnerability scanner used to crawl apps and test endpoints for injection and configuration flaws for security teams. `Open Source` `Free` [Website](https://wapiti-scanner.github.io/)
@@ -243,13 +243,13 @@ Tools and platforms for securing cloud workloads, configurations and control pla
 - [ScubaGear](https://hackingtools.ai/tools/scubagear) - ScubaGear is a free public-domain assessment tool used to check Microsoft 365 tenants against CISA secure configuration baselines for M365 admins. `Free` [Website](https://www.cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba-project)
 - [Steampipe (Turbot)](https://hackingtools.ai/tools/steampipe) - Steampipe by Turbot is a free query engine used to inspect live cloud and SaaS APIs with SQL for security, compliance, and cloud operations teams. `Open Source` `Free` [Website](https://steampipe.io)
 - [Trivy](https://hackingtools.ai/tools/trivy) - Aqua Security's open-source scanner for vulnerabilities, misconfigurations, secrets and SBOMs across containers, code, Kubernetes and cloud targets. `Open Source` `Free` [Website](https://trivy.dev/)
-- [Wiz](https://hackingtools.ai/tools/wiz) - Commercial cloud and AI security platform that maps code, cloud and runtime into a security graph to prioritise exploitable risk. `Paid` [Website](https://www.wiz.io/)
+- [Wiz](https://hackingtools.ai/tools/wiz) - Commercial cloud and AI security platform that maps code, cloud and runtime into a security graph to prioritize exploitable risk. `Paid` [Website](https://www.wiz.io/)
 
 ## Threat Intelligence
 
 Category page: [Threat Intelligence](https://hackingtools.ai/categories/threat-intelligence)
 
-Feeds, platforms and tooling that collect, enrich and operationalize indicators and adversary tradecraft.
+Threat intelligence platforms, feeds, and tools for collecting, enriching, and operationalizing IOCs and adversary tradecraft for SOC teams.
 
 - [AbuseIPDB](https://hackingtools.ai/tools/abuseipdb) - AbuseIPDB is a freemium IP abuse reporting and reputation service with a free API tier plus paid Basic and Premium plans for higher limits. `Freemium` [Website](https://www.abuseipdb.com/)
 - [Cloudflare Zero Wire](https://hackingtools.ai/tools/cloudflare-zero-wire) - Cloudflare Zero Wire is a free public vulnerability intelligence feed on Cloudflare Radar with plain-language briefings on critical internet-facing CVEs. `Free` [Website](https://radar.cloudflare.com/security/zero-wire)
@@ -266,7 +266,7 @@ Feeds, platforms and tooling that collect, enrich and operationalize indicators 
 
 Category page: [Identity & Access](https://hackingtools.ai/categories/identity-access)
 
-Tools for authentication, authorization, privileged access and secrets management.
+Identity and access security tools for auditing authentication, Active Directory, privileged access, and SSO configurations for security teams.
 
 - [1Password](https://hackingtools.ai/tools/1password) - Commercial credential vault and access platform for passwords, passkeys and secrets across individuals, families and organizations. `Paid` [Website](https://1password.com/)
 - [Auth0](https://hackingtools.ai/tools/auth0) - Auth0 by Okta is a customer identity platform for authentication, SSO, MFA and authorization, with a Free plan up to 25,000 monthly active users. `Freemium` [Website](https://auth0.com/)
@@ -317,7 +317,7 @@ Category page: [Vulnerability Management](https://hackingtools.ai/categories/vul
 
 Discovery, prioritization and tracking of known weaknesses across assets: vulnerability scanners, prioritization platforms and remediation workflows.
 
-- [Bugcrowd](https://hackingtools.ai/tools/bugcrowd) - Bugcrowd is a crowdsourced security platform for bug bounties, VDPs, pen testing and red team programmes with researcher matching and triage. `Freemium` [Website](https://www.bugcrowd.com/)
+- [Bugcrowd](https://hackingtools.ai/tools/bugcrowd) - Bugcrowd is a crowdsourced security platform for bug bounties, VDPs, pen testing and red team programs, with researcher matching and triage. `Freemium` [Website](https://www.bugcrowd.com/)
 - [DefectDojo](https://hackingtools.ai/tools/defectdojo) - DefectDojo is an open-source vulnerability management platform used to import, deduplicate, and track scanner findings for AppSec and DevSecOps teams. `Open Source` `Freemium` [Website](https://defectdojo.com)
 - [Greenbone Community Edition (OpenVAS)](https://hackingtools.ai/tools/greenbone) - Greenbone Community Edition is the free OpenVAS stack for known network weaknesses. The Community Feed is free; paid OPENVAS products add the Enterprise Feed. `Open Source` `Free` [Website](https://www.greenbone.net/en/)
 - [Grype](https://hackingtools.ai/tools/grype) - Grype is a free open-source vulnerability scanner from Anchore used to find known flaws in container images, filesystems, and SBOMs for DevSecOps teams. `Open Source` `Free` [Website](https://oss.anchore.com/docs/guides/vulnerability/)
@@ -331,7 +331,7 @@ Discovery, prioritization and tracking of known weaknesses across assets: vulner
 
 Category page: [Mobile Security](https://hackingtools.ai/categories/mobile-security)
 
-Tools for assessing and hardening Android and iOS applications and devices.
+Mobile security tools for assessing, reverse engineering, and hardening Android and iOS apps and devices for pentesters and AppSec teams.
 
 - [Apktool](https://hackingtools.ai/tools/apktool) - Apktool is a free reverse engineering tool used to decode and rebuild Android APK resources and smali code for mobile app security reviewers. `Open Source` `Free` [Website](https://apktool.org)
 - [drozer](https://hackingtools.ai/tools/drozer) - drozer is a free dynamic analysis framework used to probe Android app IPC and attack surface for mobile security testers assessing devices they own. `Open Source` `Free` [Website](https://labs.reversec.com/tools/drozer)
@@ -440,7 +440,7 @@ Network security and monitoring tools for capturing packets, detecting intrusion
 - [tcpdump](https://hackingtools.ai/tools/tcpdump) - tcpdump is a free, open source command-line packet analyzer used to capture and inspect network traffic for network analysts, defenders and security beginners. `Open Source` `Free` [Website](https://www.tcpdump.org/)
 - [Tetragon](https://hackingtools.ai/tools/tetragon) - Tetragon is a free eBPF-based runtime security tool used to observe and block risky process, file, and network activity for Kubernetes and Linux platform teams. `Open Source` `Free` [Website](https://tetragon.io)
 - [Wireshark](https://hackingtools.ai/tools/wireshark) - Open-source network protocol analyzer for capturing and inspecting traffic live or from saved files, with deep dissection and display filters. `Open Source` `Free` [Website](https://www.wireshark.org/)
-- [Zeek](https://hackingtools.ai/tools/zeek) - Zeek is a free open-source network security monitor that passively analyses traffic into rich logs for detection, forensics and SIEM workflows. `Open Source` `Free` [Website](https://zeek.org/)
+- [Zeek](https://hackingtools.ai/tools/zeek) - Zeek is a free open-source network security monitor that passively analyzes traffic into rich logs for detection, forensics and SIEM workflows. `Open Source` `Free` [Website](https://zeek.org/)
 
 ## Secrets & Software Supply Chain
 

@@ -49,7 +49,7 @@
       "url": "https://hackingtools.ai/categories/cloud-security"
     },
     {
-      "description": "Feeds, platforms and tooling that collect, enrich and operationalize indicators and adversary tradecraft.",
+      "description": "Threat intelligence platforms, feeds, and tools for collecting, enriching, and operationalizing IOCs and adversary tradecraft for SOC teams.",
       "lastmod": "2026-12-19",
       "name": "Threat Intelligence",
       "order": 6,
@@ -57,7 +57,7 @@
       "url": "https://hackingtools.ai/categories/threat-intelligence"
     },
     {
-      "description": "Tools for authentication, authorization, privileged access and secrets management.",
+      "description": "Identity and access security tools for auditing authentication, Active Directory, privileged access, and SSO configurations for security teams.",
       "lastmod": "2026-10-25",
       "name": "Identity & Access",
       "order": 7,
@@ -81,7 +81,7 @@
       "url": "https://hackingtools.ai/categories/vulnerability-management"
     },
     {
-      "description": "Tools for assessing and hardening Android and iOS applications and devices.",
+      "description": "Mobile security tools for assessing, reverse engineering, and hardening Android and iOS apps and devices for pentesters and AppSec teams.",
       "lastmod": "2026-11-27",
       "name": "Mobile Security",
       "order": 10,
@@ -911,7 +911,7 @@
         }
       ],
       "slug": "bugcrowd",
-      "summary": "Bugcrowd is a crowdsourced security platform for bug bounties, VDPs, pen testing and red team programmes with researcher matching and triage."
+      "summary": "Bugcrowd is a crowdsourced security platform for bug bounties, VDPs, pen testing and red team programs, with researcher matching and triage."
     },
     {
       "category": "Application Security",
@@ -933,7 +933,7 @@
         }
       ],
       "slug": "burp-suite",
-      "summary": "Commercial web application security toolkit centred on an intercepting proxy, with a free Community Edition and paid Professional and DAST editions."
+      "summary": "Commercial web application security toolkit centered on an intercepting proxy, with a free Community Edition and paid Professional and DAST editions."
     },
     {
       "category": "Application Security",
@@ -5588,7 +5588,7 @@
       "pricing": "freemium",
       "secondary_categories": [],
       "slug": "sonarqube",
-      "summary": "SonarQube analyses code for bugs, vulnerabilities and code smells across many languages, with a free Community Build and commercial Server or Cloud editions."
+      "summary": "SonarQube analyzes code for bugs, vulnerabilities and code smells across many languages, with a free Community Build and commercial Server or Cloud editions."
     },
     {
       "category": "Secrets & Software Supply Chain",
@@ -6583,7 +6583,7 @@
         }
       ],
       "slug": "wiz",
-      "summary": "Commercial cloud and AI security platform that maps code, cloud and runtime into a security graph to prioritise exploitable risk."
+      "summary": "Commercial cloud and AI security platform that maps code, cloud and runtime into a security graph to prioritize exploitable risk."
     },
     {
       "category": "Offensive Security & Pentesting",
@@ -6719,7 +6719,7 @@
         }
       ],
       "slug": "zeek",
-      "summary": "Zeek is a free open-source network security monitor that passively analyses traffic into rich logs for detection, forensics and SIEM workflows."
+      "summary": "Zeek is a free open-source network security monitor that passively analyzes traffic into rich logs for detection, forensics and SIEM workflows."
     },
     {
       "category": "Identity & Access",
