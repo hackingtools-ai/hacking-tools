@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-21. Tools: 319. Categories: 20. Guides: 7.
+Last updated: 2026-12-21. Tools: 321. Categories: 20. Guides: 7.
 
 ## Legend
 
@@ -491,8 +491,10 @@ Category page: [Honeypots & Deception](https://hackingtools.ai/categories/honeyp
 
 Honeypots and deception tools used to deploy decoy services and record attacker activity, for security teams defending networks that they operate.
 
+- [Beelzebub](https://hackingtools.ai/tools/beelzebub) - Beelzebub is a free, open-source deception framework used to deploy YAML-configured and LLM-powered honeypots for security teams and threat researchers. `Open Source` `Free` [Website](https://docs.beelzebub.ai)
 - [Canarytokens](https://hackingtools.ai/tools/canarytokens) - Canarytokens is a free tripwire token service used to alert defenders when a planted URL, file, or credential is accessed on systems they protect. `Free` [Website](https://canarytokens.org)
 - [Cowrie](https://hackingtools.ai/tools/cowrie) - Cowrie is a free and open-source SSH and Telnet honeypot used to record attacker logins and shell sessions for security teams and researchers. `Open Source` `Free` [Website](https://cowrie.org)
+- [Galah](https://hackingtools.ai/tools/galah) - Galah is a free, open-source LLM-powered web honeypot used to dynamically mimic web applications and log probes for threat researchers and defenders. `Open Source` `Free` [Website](https://github.com/0x4D31/galah)
 - [OpenCanary](https://hackingtools.ai/tools/opencanary) - OpenCanary is a free, open-source, multi-protocol network honeypot used to alert on attacker activity inside networks that security teams operate. `Open Source` `Free` [Website](https://opencanary.org)
 - [T-Pot](https://hackingtools.ai/tools/t-pot) - T-Pot is a free, open-source multi-honeypot platform used to run, log, and visualize many decoy services for teams defending networks they operate. `Open Source` `Free` [Website](https://github.com/telekom-security/tpotce)
 - [Tracebit](https://hackingtools.ai/tools/tracebit) - Tracebit is a freemium deception platform used to deploy security canaries across cloud, Kubernetes, CI/CD, identity and workstations to catch intrusions. `Freemium` [Website](https://tracebit.com/)

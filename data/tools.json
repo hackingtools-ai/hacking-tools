@@ -718,6 +718,28 @@
       "summary": "BeEF is a free, open-source penetration testing framework used to assess client-side security through hooked web browsers for authorized security testers."
     },
     {
+      "category": "Honeypots & Deception",
+      "category_slug": "honeypots-deception",
+      "category_url": "https://hackingtools.ai/categories/honeypots-deception",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/beelzebub",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Beelzebub",
+      "official_url": "https://docs.beelzebub.ai",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "AI & LLM Security",
+          "slug": "ai-llm-security",
+          "url": "https://hackingtools.ai/categories/ai-llm-security"
+        }
+      ],
+      "slug": "beelzebub",
+      "summary": "Beelzebub is a free, open-source deception framework used to deploy YAML-configured and LLM-powered honeypots for security teams and threat researchers."
+    },
+    {
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
@@ -2361,6 +2383,28 @@
       ],
       "slug": "frida",
       "summary": "Frida is a free open-source dynamic instrumentation toolkit for hooking and tracing running apps on desktop, mobile and embedded platforms."
+    },
+    {
+      "category": "Honeypots & Deception",
+      "category_slug": "honeypots-deception",
+      "category_url": "https://hackingtools.ai/categories/honeypots-deception",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/galah",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Galah",
+      "official_url": "https://github.com/0x4D31/galah",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "AI & LLM Security",
+          "slug": "ai-llm-security",
+          "url": "https://hackingtools.ai/categories/ai-llm-security"
+        }
+      ],
+      "slug": "galah",
+      "summary": "Galah is a free, open-source LLM-powered web honeypot used to dynamically mimic web applications and log probes for threat researchers and defenders."
     },
     {
       "category": "AI & LLM Security",
