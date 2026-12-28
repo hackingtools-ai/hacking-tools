@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-21. Tools: 321. Categories: 20. Guides: 7.
+Last updated: 2026-12-28. Tools: 325. Categories: 20. Guides: 9.
 
 ## Legend
 
@@ -52,6 +52,7 @@ Offensive security tools for authorized testing: exploitation frameworks, networ
 - [Cariddi](https://hackingtools.ai/tools/cariddi) - Cariddi is a free, open-source Go crawler that takes a list of domains and scans the pages it finds for endpoints, secrets, API keys, tokens and file types. `Open Source` `Free` [Website](https://github.com/edoardottt/cariddi)
 - [Certipy](https://hackingtools.ai/tools/certipy) - Certipy is a free open-source toolkit for enumerating and assessing Active Directory Certificate Services (AD CS) in authorized pentests and labs. `Open Source` `Free` [Website](https://certipy.com/)
 - [Chisel](https://hackingtools.ai/tools/chisel) - Chisel is a free TCP/UDP tunnel over HTTP used to reach internal networks through firewalls for pentesters and red teams on authorized targets. `Open Source` `Free` [Website](https://github.com/jpillora/chisel)
+- [Ciphey](https://hackingtools.ai/tools/ciphey) - Ciphey is a free, open-source automated decoder used to read unknown encodings and classic ciphers for security analysts, responders, and CTF players. `Open Source` `Free` [Website](https://bee-san.github.io/Ciphey/)
 - [Claude-BugHunter](https://hackingtools.ai/tools/claude-bughunter) - Claude-BugHunter is a free open-source skill bundle used to guide authorized bug-bounty and red-team work in coding agents for testers and security researchers. `Open Source` `Free` [Website](https://elementalsouls.github.io/Claude-BugHunter/)
 - [Cobalt Strike](https://hackingtools.ai/tools/cobalt-strike) - Commercial adversary-simulation platform for red teams, built around the Beacon post-exploitation agent and a shared team server. `Paid` [Website](https://www.cobaltstrike.com/)
 - [CyberStrikeAI](https://hackingtools.ai/tools/cyberstrikeai) - CyberStrikeAI is a free, open-source, Go-based AI platform used to run agent-driven security testing with 100+ bundled tools for authorized security teams. `Open Source` `Free` [Website](https://github.com/AIPentest/CyberStrikeAI)
@@ -449,6 +450,7 @@ Category page: [Secrets & Software Supply Chain](https://hackingtools.ai/categor
 Secrets and software supply chain tools for finding leaked credentials, scanning dependencies, and hardening build pipelines for AppSec and platform teams.
 
 - [AWS Credential Daemon (credsd)](https://hackingtools.ai/tools/aws-credential-daemon) - AWS Credential Daemon (credsd) is a free, open source local daemon used to keep AWS credentials encrypted on disk and serve short-lived sessions to developers. `Open Source` `Free` [Website](https://docs.aws.amazon.com/cli/latest/userguide/cli-authentication-credsd.html)
+- [Betterleaks](https://hackingtools.ai/tools/betterleaks) - Betterleaks is a free, open-source secrets scanner used to find leaked credentials in code and git history for developers and security teams. `Open Source` `Free` [Website](https://betterleaks.com/)
 - [Chainguard](https://hackingtools.ai/tools/chainguard) - Chainguard is a freemium supply chain security service used to pull hardened, minimal container images and libraries rebuilt from source for DevOps teams. `Freemium` [Website](https://www.chainguard.dev)
 - [Cosign (Sigstore)](https://hackingtools.ai/tools/cosign) - Cosign by Sigstore is a free signing tool used to sign and verify container images, binaries, and attestations for DevSecOps and software supply chain teams. `Open Source` `Free` [Website](https://docs.sigstore.dev)
 - [gh secure](https://hackingtools.ai/tools/gh-secure) - gh secure is a free open-source GitHub CLI extension from GitHub Security Lab used to turn on core security settings for public GitHub repositories. `Open Source` `Free` [Website](https://github.com/GitHubSecurityLab/gh-secure)
@@ -478,12 +480,14 @@ Category page: [Hardware & IoT Security](https://hackingtools.ai/categories/hard
 
 Hardware and IoT security tools for firmware, RFID, NFC, SDR, and embedded research, including ChipWhisperer, HackRF One, EMBA, Proxmark3, and Flipper Zero.
 
+- [Bus Pirate](https://hackingtools.ai/tools/bus-pirate) - Bus Pirate is a paid hardware interface with open-source firmware used to probe serial buses and debug embedded chips for hardware security researchers. `Open Source` `Paid` [Website](https://docs.buspirate.com)
 - [ChipWhisperer](https://hackingtools.ai/tools/chipwhisperer) - ChipWhisperer is NewAE's open-source toolchain for side-channel power analysis and glitching attacks, covering capture hardware, firmware, and Python APIs. `Open Source` `Freemium` [Website](https://www.newae.com)
 - [EMBA](https://hackingtools.ai/tools/emba) - EMBA is an open-source firmware analyzer used to extract firmware, find vulnerabilities, and build SBOMs for penetration testers and product security teams. `Open Source` `Free` [Website](https://www.securefirmware.de)
 - [FACT (Firmware Analysis and Comparison Tool)](https://hackingtools.ai/tools/fact-firmware-analysis) - FACT is a free open-source platform used to unpack firmware and find vulnerabilities, credentials, and crypto material for IoT and embedded researchers. `Open Source` `Free` [Website](https://fkie-cad.github.io/FACT_core/)
 - [Flipper Zero](https://hackingtools.ai/tools/flipper-zero) - Flipper Zero is a paid portable multi-tool used to research RFID, NFC, infrared, Sub-GHz, and GPIO targets for hardware and wireless security practitioners. `Open Source` `Paid` [Website](https://flipper.net)
 - [HackRF One](https://hackingtools.ai/tools/hackrf-one) - HackRF One from Great Scott Gadgets is an open-source software defined radio that can transmit or receive signals from 1 MHz to 6 GHz over USB. `Open Source` `Paid` [Website](https://greatscottgadgets.com/hackrf/one/)
 - [Proxmark3 (Iceman / RRG)](https://hackingtools.ai/tools/proxmark3) - Proxmark3 (Iceman / RRG) is a free RFID and NFC research platform used to analyze and test contactless cards and readers for hardware security practitioners. `Open Source` `Free` [Website](https://www.icedev.se)
+- [Unblob](https://hackingtools.ai/tools/unblob) - Unblob is a free, open-source extraction suite used to recursively unpack firmware images and binary containers for IoT security researchers and analysts. `Open Source` `Free` [Website](https://unblob.org)
 
 ## Honeypots & Deception
 
@@ -505,7 +509,9 @@ Honeypots and deception tools used to deploy decoy services and record attacker 
 - [AI Hacking Tools: Autonomous Pentest Agents and Platforms](https://hackingtools.ai/guides/ai-hacking-tools) - AI hacking tools are security testing tools that use AI agents to plan, run and validate offensive tests, so a person reviews proven findings instead of a…
 - [Cybersecurity Learning Platforms With Hands-On Labs](https://hackingtools.ai/guides/cybersecurity-learning-platforms) - Cybersecurity learning platforms give you hosted labs, courses and guided paths, so you can practice hands-on skills without building your own lab.
 - [GitHub Actions Security Tools: Audit and Harden Workflows](https://hackingtools.ai/guides/github-actions-security-tools) - GitHub Actions security tools check the workflow files, runners and repository settings that run your CI, so you can find and fix weak spots before a…
+- [Honeypot Tools Compared: OpenCanary vs T-Pot vs Cowrie](https://hackingtools.ai/guides/honeypot-tools-compared) - The best open-source honeypot depends on what you want to learn and how much hardware you can spare.
 - [How to Get Into Cybersecurity: A Beginner Roadmap](https://hackingtools.ai/guides/how-to-get-into-cybersecurity) - To get into cybersecurity, learn the fundamentals first (networking, Linux, Windows and basic scripting), pick one starting path such as SOC analyst…
+- [Web App Pentesting Tools: Scanners, Fuzzers & Proxies](https://hackingtools.ai/guides/web-application-pentesting-tools) - A practical web application pentest runs in stages rather than relying on a single scanner.
 - [Web Proxy Tools: Burp Suite vs Caido vs ZAP](https://hackingtools.ai/guides/web-proxy-tools) - An intercepting web proxy sits between your browser or API client and a target server so you can inspect, pause, modify, and replay HTTP, HTTPS, and…
 - [What Is Dynamic Weird Machine Programming?](https://hackingtools.ai/guides/what-is-dynamic-weird-machine-programming) - Dynamic weird machine programming is a technique OpenAI described on 15 December 2026, in which a reasoning model stays involved while an exploit runs and…
 

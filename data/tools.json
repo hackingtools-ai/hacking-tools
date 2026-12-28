@@ -199,19 +199,37 @@
       "url": "https://hackingtools.ai/guides/github-actions-security-tools"
     },
     {
+      "date_modified": "2026-12-28T08:31:19.192Z",
+      "description": "The best open-source honeypot depends on what you want to learn and how much hardware you can spare.",
+      "lastmod": "2026-12-28T08:31:19.192Z",
+      "order": 4,
+      "slug": "honeypot-tools-compared",
+      "title": "Honeypot Tools Compared: OpenCanary vs T-Pot vs Cowrie",
+      "url": "https://hackingtools.ai/guides/honeypot-tools-compared"
+    },
+    {
       "date_modified": "2026-12-14T09:32:33.604Z",
       "description": "To get into cybersecurity, learn the fundamentals first (networking, Linux, Windows and basic scripting), pick one starting path such as SOC analyst\u2026",
       "lastmod": "2026-12-14T09:32:33.604Z",
-      "order": 4,
+      "order": 5,
       "slug": "how-to-get-into-cybersecurity",
       "title": "How to Get Into Cybersecurity: A Beginner Roadmap",
       "url": "https://hackingtools.ai/guides/how-to-get-into-cybersecurity"
     },
     {
+      "date_modified": "2026-12-28T09:45:27.270Z",
+      "description": "A practical web application pentest runs in stages rather than relying on a single scanner.",
+      "lastmod": "2026-12-28T09:45:27.270Z",
+      "order": 6,
+      "slug": "web-application-pentesting-tools",
+      "title": "Web App Pentesting Tools: Scanners, Fuzzers & Proxies",
+      "url": "https://hackingtools.ai/guides/web-application-pentesting-tools"
+    },
+    {
       "date_modified": "2026-12-21T08:33:16.319Z",
       "description": "An intercepting web proxy sits between your browser or API client and a target server so you can inspect, pause, modify, and replay HTTP, HTTPS, and\u2026",
       "lastmod": "2026-12-21T08:33:16.319Z",
-      "order": 5,
+      "order": 7,
       "slug": "web-proxy-tools",
       "title": "Web Proxy Tools: Burp Suite vs Caido vs ZAP",
       "url": "https://hackingtools.ai/guides/web-proxy-tools"
@@ -220,7 +238,7 @@
       "date_modified": "2026-12-16T15:24:14.555Z",
       "description": "Dynamic weird machine programming is a technique OpenAI described on 15 December 2026, in which a reasoning model stays involved while an exploit runs and\u2026",
       "lastmod": "2026-12-16T15:24:14.555Z",
-      "order": 6,
+      "order": 8,
       "slug": "what-is-dynamic-weird-machine-programming",
       "title": "What Is Dynamic Weird Machine Programming?",
       "url": "https://hackingtools.ai/guides/what-is-dynamic-weird-machine-programming"
@@ -762,6 +780,28 @@
       "summary": "Bettercap is a free open-source network attack framework used to run recon and MITM tests on Wi-Fi, BLE, and IP networks for authorized security testers."
     },
     {
+      "category": "Secrets & Software Supply Chain",
+      "category_slug": "secrets-software-supply-chain",
+      "category_url": "https://hackingtools.ai/categories/secrets-software-supply-chain",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/betterleaks",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Betterleaks",
+      "official_url": "https://betterleaks.com/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Application Security",
+          "slug": "application-security",
+          "url": "https://hackingtools.ai/categories/application-security"
+        }
+      ],
+      "slug": "betterleaks",
+      "summary": "Betterleaks is a free, open-source secrets scanner used to find leaked credentials in code and git history for developers and security teams."
+    },
+    {
       "category": "Malware Analysis & Reverse Engineering",
       "category_slug": "malware-analysis",
       "category_url": "https://hackingtools.ai/categories/malware-analysis",
@@ -934,6 +974,22 @@
       ],
       "slug": "burp-suite",
       "summary": "Commercial web application security toolkit centered on an intercepting proxy, with a free Community Edition and paid Professional and DAST editions."
+    },
+    {
+      "category": "Hardware & IoT Security",
+      "category_slug": "hardware-iot-security",
+      "category_url": "https://hackingtools.ai/categories/hardware-iot-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/bus-pirate",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Bus Pirate",
+      "official_url": "https://docs.buspirate.com",
+      "open_source": true,
+      "pricing": "paid",
+      "secondary_categories": [],
+      "slug": "bus-pirate",
+      "summary": "Bus Pirate is a paid hardware interface with open-source firmware used to probe serial buses and debug embedded chips for hardware security researchers."
     },
     {
       "category": "Application Security",
@@ -1232,6 +1288,28 @@
       ],
       "slug": "chisel",
       "summary": "Chisel is a free TCP/UDP tunnel over HTTP used to reach internal networks through firewalls for pentesters and red teams on authorized targets."
+    },
+    {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/ciphey",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Ciphey",
+      "official_url": "https://bee-san.github.io/Ciphey/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Digital Forensics & Incident Response",
+          "slug": "digital-forensics-incident-response",
+          "url": "https://hackingtools.ai/categories/digital-forensics-incident-response"
+        }
+      ],
+      "slug": "ciphey",
+      "summary": "Ciphey is a free, open-source automated decoder used to read unknown encodings and classic ciphers for security analysts, responders, and CTF players."
     },
     {
       "category": "Offensive Security & Pentesting",
@@ -6188,6 +6266,28 @@
       ],
       "slug": "ultrafuzz",
       "summary": "Ultrafuzz is an open-source orchestrator from the Monad Foundation that runs AI agents to fuzz Solidity smart contracts, hunt threats, and report findings."
+    },
+    {
+      "category": "Hardware & IoT Security",
+      "category_slug": "hardware-iot-security",
+      "category_url": "https://hackingtools.ai/categories/hardware-iot-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/unblob",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Unblob",
+      "official_url": "https://unblob.org",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Digital Forensics & Incident Response",
+          "slug": "digital-forensics-incident-response",
+          "url": "https://hackingtools.ai/categories/digital-forensics-incident-response"
+        }
+      ],
+      "slug": "unblob",
+      "summary": "Unblob is a free, open-source extraction suite used to recursively unpack firmware images and binary containers for IoT security researchers and analysts."
     },
     {
       "category": "Threat Intelligence",
