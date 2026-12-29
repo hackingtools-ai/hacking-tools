@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-28. Tools: 325. Categories: 20. Guides: 9.
+Last updated: 2026-12-28. Tools: 329. Categories: 20. Guides: 9.
 
 ## Legend
 
@@ -66,6 +66,7 @@ Offensive security tools for authorized testing: exploitation frameworks, networ
 - [ffuf](https://hackingtools.ai/tools/ffuf) - Fast open-source web fuzzer written in Go for directory, virtual-host and parameter discovery during authorized web assessments. `Open Source` `Free` [Website](https://github.com/ffuf/ffuf)
 - [Ghostwriter](https://hackingtools.ai/tools/ghostwriter) - Ghostwriter is a free, open-source platform used to manage penetration testing projects and generate client reports for red teams and security consultancies. `Open Source` `Free` [Website](https://www.ghostwriter.wiki)
 - [Gobuster](https://hackingtools.ai/tools/gobuster) - Fast open-source Go tool for directory, DNS, virtual-host and cloud-bucket brute-forcing during authorized web and infrastructure assessments. `Open Source` `Free` [Website](https://github.com/OJ/gobuster)
+- [HackBrowserData](https://hackingtools.ai/tools/hackbrowserdata) - HackBrowserData is a free, open-source command-line tool used to export saved browser data for authorized security testers and forensic analysts. `Open Source` `Free` [Website](https://hackbrowserdata.org)
 - [Hacktron AI](https://hackingtools.ai/tools/hacktron) - Hacktron is an AI offensive security platform for continuous red teaming, white-box pentests with source code, and security review of every pull request. `Paid` [Website](https://www.hacktron.ai)
 - [Hadrian](https://hackingtools.ai/tools/hadrian) - Hadrian is a paid offensive security platform used to find and validate exploitable external exposures and run AI pentests for enterprise security teams. `Paid` [Website](https://hadrian.io)
 - [Hashcat](https://hackingtools.ai/tools/hashcat) - Free, open-source password recovery utility that cracks many hash types on CPU and GPU hardware for authorized audits and penetration tests. `Open Source` `Free` [Website](https://hashcat.net/hashcat/)
@@ -405,6 +406,7 @@ Wireless security tools for monitoring, auditing, and testing Wi-Fi, Bluetooth, 
 - [hcxtools](https://hackingtools.ai/tools/hcxtools) - hcxtools is a free open-source suite of Linux tools used to convert Wi-Fi capture files into hashes for password recovery tools for wireless testers. `Open Source` `Free` [Website](https://github.com/ZerBea/hcxtools)
 - [Kismet](https://hackingtools.ai/tools/kismet) - Kismet is a free open-source wireless sniffer and WIDS used to detect Wi-Fi, Bluetooth, and RF devices for network defenders and authorized testers. `Open Source` `Free` [Website](https://www.kismetwireless.net/)
 - [WiFi Pineapple](https://hackingtools.ai/tools/wifi-pineapple) - WiFi Pineapple is a paid family of Hak5 hardware used to audit Wi-Fi networks and test rogue access point exposure for authorized wireless security testers. `Paid` [Website](https://shop.hak5.org/products/wifi-pineapple)
+- [Wifite2](https://hackingtools.ai/tools/wifite2) - Wifite2 is a free, open-source Python wireless auditor used to automate Wi-Fi assessment workflows on Linux for authorized pentesters and security teams. `Open Source` `Free` [Website](https://github.com/kimocoder/wifite2)
 
 ## Web3 & Blockchain Security
 
@@ -432,6 +434,7 @@ Network security and monitoring tools for capturing packets, detecting intrusion
 - [CrowdSec](https://hackingtools.ai/tools/crowdsec) - CrowdSec is a freemium intrusion prevention engine used to spot attacks in logs and HTTP traffic and block them with bouncers for sysadmins and SOC teams. `Open Source` `Freemium` [Website](https://www.crowdsec.net)
 - [LuLu](https://hackingtools.ai/tools/lulu) - LuLu is a free, open-source macOS firewall from Objective-See that alerts you when an app or process tries to make a new outgoing network connection. `Open Source` `Free` [Website](https://objective-see.org/products/lulu.html)
 - [Malcolm](https://hackingtools.ai/tools/malcolm) - Malcolm is a free open-source network traffic analysis suite used to ingest PCAPs, Zeek logs, and Suricata alerts for SOC analysts and DFIR teams. `Open Source` `Free` [Website](https://cisagov.github.io/Malcolm/)
+- [Maltrail](https://hackingtools.ai/tools/maltrail) - Maltrail is a free, open-source detection tool used to identify malicious network traffic for security teams, system administrators, and defenders. `Open Source` `Free` [Website](https://www.sekuripy.hr/labs/maltrail/)
 - [ntopng](https://hackingtools.ai/tools/ntopng) - ntopng is a freemium web-based traffic monitor used to inspect live network flows and talking hosts for network operations and security teams. `Open Source` `Freemium` [Website](https://www.ntop.org)
 - [Palo Alto Networks](https://hackingtools.ai/tools/palo-alto-networks) - Palo Alto Networks provides enterprise cybersecurity across next-generation firewalls, cloud security and security operations platforms. `Paid` [Website](https://www.paloaltonetworks.com/)
 - [RITA](https://hackingtools.ai/tools/rita) - RITA is a free and open-source network traffic analysis framework used to detect command and control communication in Zeek logs for threat hunters. `Open Source` `Free` [Website](https://www.activecountermeasures.com/free-tools/rita/)
@@ -481,6 +484,7 @@ Category page: [Hardware & IoT Security](https://hackingtools.ai/categories/hard
 Hardware and IoT security tools for firmware, RFID, NFC, SDR, and embedded research, including ChipWhisperer, HackRF One, EMBA, Proxmark3, and Flipper Zero.
 
 - [Bus Pirate](https://hackingtools.ai/tools/bus-pirate) - Bus Pirate is a paid hardware interface with open-source firmware used to probe serial buses and debug embedded chips for hardware security researchers. `Open Source` `Paid` [Website](https://docs.buspirate.com)
+- [ChameleonUltra](https://hackingtools.ai/tools/chameleonultra) - ChameleonUltra is a paid hardware device with open-source firmware used to emulate, read, and test HF and LF RFID tags for authorized security researchers. `Open Source` `Paid` [Website](https://chameleonultra.com)
 - [ChipWhisperer](https://hackingtools.ai/tools/chipwhisperer) - ChipWhisperer is NewAE's open-source toolchain for side-channel power analysis and glitching attacks, covering capture hardware, firmware, and Python APIs. `Open Source` `Freemium` [Website](https://www.newae.com)
 - [EMBA](https://hackingtools.ai/tools/emba) - EMBA is an open-source firmware analyzer used to extract firmware, find vulnerabilities, and build SBOMs for penetration testers and product security teams. `Open Source` `Free` [Website](https://www.securefirmware.de)
 - [FACT (Firmware Analysis and Comparison Tool)](https://hackingtools.ai/tools/fact-firmware-analysis) - FACT is a free open-source platform used to unpack firmware and find vulnerabilities, credentials, and crypto material for IoT and embedded researchers. `Open Source` `Free` [Website](https://fkie-cad.github.io/FACT_core/)
