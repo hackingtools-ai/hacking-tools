@@ -181,10 +181,19 @@
       "url": "https://hackingtools.ai/guides/ai-hacking-tools"
     },
     {
+      "date_modified": "2026-12-30T09:45:54.086Z",
+      "description": "Blue team practice labs give SOC analysts, incident responders, and aspiring defenders realistic logs, packet captures, memory images, and vulnerable\u2026",
+      "lastmod": "2026-12-30T09:45:54.086Z",
+      "order": 2,
+      "slug": "blue-team-practice-labs",
+      "title": "Blue Team Practice Labs: Free & Paid SOC Platforms",
+      "url": "https://hackingtools.ai/guides/blue-team-practice-labs"
+    },
+    {
       "date_modified": "2026-12-12T16:36:42.283Z",
       "description": "Cybersecurity learning platforms give you hosted labs, courses and guided paths, so you can practice hands-on skills without building your own lab.",
       "lastmod": "2026-12-12T16:36:42.283Z",
-      "order": 2,
+      "order": 3,
       "slug": "cybersecurity-learning-platforms",
       "title": "Cybersecurity Learning Platforms With Hands-On Labs",
       "url": "https://hackingtools.ai/guides/cybersecurity-learning-platforms"
@@ -193,7 +202,7 @@
       "date_modified": "2026-12-12T16:36:42.283Z",
       "description": "GitHub Actions security tools check the workflow files, runners and repository settings that run your CI, so you can find and fix weak spots before a\u2026",
       "lastmod": "2026-12-12T16:36:42.283Z",
-      "order": 3,
+      "order": 4,
       "slug": "github-actions-security-tools",
       "title": "GitHub Actions Security Tools: Audit and Harden Workflows",
       "url": "https://hackingtools.ai/guides/github-actions-security-tools"
@@ -202,7 +211,7 @@
       "date_modified": "2026-12-28T08:31:19.192Z",
       "description": "The best open-source honeypot depends on what you want to learn and how much hardware you can spare.",
       "lastmod": "2026-12-28T08:31:19.192Z",
-      "order": 4,
+      "order": 5,
       "slug": "honeypot-tools-compared",
       "title": "Honeypot Tools Compared: OpenCanary vs T-Pot vs Cowrie",
       "url": "https://hackingtools.ai/guides/honeypot-tools-compared"
@@ -211,7 +220,7 @@
       "date_modified": "2026-12-14T09:32:33.604Z",
       "description": "To get into cybersecurity, learn the fundamentals first (networking, Linux, Windows and basic scripting), pick one starting path such as SOC analyst\u2026",
       "lastmod": "2026-12-14T09:32:33.604Z",
-      "order": 5,
+      "order": 6,
       "slug": "how-to-get-into-cybersecurity",
       "title": "How to Get Into Cybersecurity: A Beginner Roadmap",
       "url": "https://hackingtools.ai/guides/how-to-get-into-cybersecurity"
@@ -220,7 +229,7 @@
       "date_modified": "2026-12-28T09:45:27.270Z",
       "description": "A practical web application pentest runs in stages rather than relying on a single scanner.",
       "lastmod": "2026-12-28T09:45:27.270Z",
-      "order": 6,
+      "order": 7,
       "slug": "web-application-pentesting-tools",
       "title": "Web App Pentesting Tools: Scanners, Fuzzers & Proxies",
       "url": "https://hackingtools.ai/guides/web-application-pentesting-tools"
@@ -229,7 +238,7 @@
       "date_modified": "2026-12-21T08:33:16.319Z",
       "description": "An intercepting web proxy sits between your browser or API client and a target server so you can inspect, pause, modify, and replay HTTP, HTTPS, and\u2026",
       "lastmod": "2026-12-21T08:33:16.319Z",
-      "order": 7,
+      "order": 8,
       "slug": "web-proxy-tools",
       "title": "Web Proxy Tools: Burp Suite vs Caido vs ZAP",
       "url": "https://hackingtools.ai/guides/web-proxy-tools"
@@ -238,7 +247,7 @@
       "date_modified": "2026-12-16T15:24:14.555Z",
       "description": "Dynamic weird machine programming is a technique OpenAI described on 15 December 2026, in which a reasoning model stays involved while an exploit runs and\u2026",
       "lastmod": "2026-12-16T15:24:14.555Z",
-      "order": 8,
+      "order": 9,
       "slug": "what-is-dynamic-weird-machine-programming",
       "title": "What Is Dynamic Weird Machine Programming?",
       "url": "https://hackingtools.ai/guides/what-is-dynamic-weird-machine-programming"
@@ -479,6 +488,28 @@
       ],
       "slug": "amass",
       "summary": "OWASP Amass maps external attack surface by discovering domains, addresses and related assets through open-source intelligence and active techniques."
+    },
+    {
+      "category": "Mobile Security",
+      "category_slug": "mobile-security",
+      "category_url": "https://hackingtools.ai/categories/mobile-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/androguard",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Androguard",
+      "official_url": "https://github.com/androguard/androguard",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Malware Analysis & Reverse Engineering",
+          "slug": "malware-analysis",
+          "url": "https://hackingtools.ai/categories/malware-analysis"
+        }
+      ],
+      "slug": "androguard",
+      "summary": "Androguard is a free, open-source Python toolkit used to parse, disassemble, and analyze Android APK and DEX files for mobile security analysts."
     },
     {
       "category": "Malware Analysis & Reverse Engineering",
@@ -3325,6 +3356,28 @@
       "summary": "Infisical is a freemium secrets platform used to store, version, and inject secrets for developers and platform teams across apps and infrastructure."
     },
     {
+      "category": "OSINT & Reconnaissance",
+      "category_slug": "osint",
+      "category_url": "https://hackingtools.ai/categories/osint",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/instaloader",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Instaloader",
+      "official_url": "https://instaloader.github.io/",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Digital Forensics & Incident Response",
+          "slug": "digital-forensics-incident-response",
+          "url": "https://hackingtools.ai/categories/digital-forensics-incident-response"
+        }
+      ],
+      "slug": "instaloader",
+      "summary": "Instaloader is a free, open-source download tool used to archive Instagram media and metadata for OSINT researchers, forensic analysts, and developers."
+    },
+    {
       "category": "Threat Intelligence",
       "category_slug": "threat-intelligence",
       "category_url": "https://hackingtools.ai/categories/threat-intelligence",
@@ -4703,6 +4756,28 @@
       "summary": "PentAGI is a freemium, open-source, self-hosted system of AI agents used to run autonomous penetration tests against targets you are authorized to test."
     },
     {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/pentest-swarm-ai",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Pentest-Swarm-AI",
+      "official_url": "https://armur.ai/open-source",
+      "open_source": true,
+      "pricing": "freemium",
+      "secondary_categories": [
+        {
+          "name": "AI & LLM Security",
+          "slug": "ai-llm-security",
+          "url": "https://hackingtools.ai/categories/ai-llm-security"
+        }
+      ],
+      "slug": "pentest-swarm-ai",
+      "summary": "Pentest-Swarm-AI is a freemium AI penetration testing tool used to find and confirm web and API vulnerabilities for security teams and developers."
+    },
+    {
       "category": "Training & Labs",
       "category_slug": "training-labs",
       "category_url": "https://hackingtools.ai/categories/training-labs",
@@ -4849,6 +4924,28 @@
       ],
       "slug": "pwn-college",
       "summary": "pwn.college is a free cybersecurity education platform used to learn core computing, Linux and binary exploitation skills through browser-based challenges."
+    },
+    {
+      "category": "Wireless Security",
+      "category_slug": "wireless-security",
+      "category_url": "https://hackingtools.ai/categories/wireless-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/pwnagotchi",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Pwnagotchi",
+      "official_url": "https://pwnagotchi.org",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Hardware & IoT Security",
+          "slug": "hardware-iot-security",
+          "url": "https://hackingtools.ai/categories/hardware-iot-security"
+        }
+      ],
+      "slug": "pwnagotchi",
+      "summary": "Pwnagotchi is a free, open-source Raspberry Pi tool used to automate WPA handshake and PMKID capture for wireless security testers and researchers."
     },
     {
       "category": "Offensive Security & Pentesting",

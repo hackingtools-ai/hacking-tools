@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-28. Tools: 329. Categories: 20. Guides: 9.
+Last updated: 2026-12-30. Tools: 333. Categories: 20. Guides: 10.
 
 ## Legend
 
@@ -92,6 +92,7 @@ Offensive security tools for authorized testing: exploitation frameworks, networ
 - [OpenHack](https://hackingtools.ai/tools/openhack) - OpenHack is a freemium, open-source AI pentesting harness used to test web apps and scan source code for developers and security teams with authorization. `Open Source` `Freemium` [Website](https://openhack.com)
 - [Parrot OS](https://hackingtools.ai/tools/parrot-os) - Debian-based open-source security OS from Parrot Security CIC, with Security, Home, HTB and related editions for authorized testing and privacy work. `Open Source` `Free` [Website](https://www.parrotsec.org/)
 - [PentAGI](https://hackingtools.ai/tools/pentagi) - PentAGI is a freemium, open-source, self-hosted system of AI agents used to run autonomous penetration tests against targets you are authorized to test. `Open Source` `Freemium` [Website](https://pentagi.com)
+- [Pentest-Swarm-AI](https://hackingtools.ai/tools/pentest-swarm-ai) - Pentest-Swarm-AI is a freemium AI penetration testing tool used to find and confirm web and API vulnerabilities for security teams and developers. `Open Source` `Freemium` [Website](https://armur.ai/open-source)
 - [pwndbg](https://hackingtools.ai/tools/pwndbg) - pwndbg is a free, open-source GDB and LLDB plugin used to inspect memory, heaps, and execution state for exploit developers and reverse engineers. `Open Source` `Free` [Website](https://pwndbg.re/)
 - [PwnDoc](https://hackingtools.ai/tools/pwndoc) - PwnDoc is a free, open-source web application used to write findings, manage vulnerability libraries, and generate DOCX reports for pentest teams. `Open Source` `Free` [Website](https://pwndoc.github.io/pwndoc/)
 - [pwntools](https://hackingtools.ai/tools/pwntools) - pwntools is a free open-source Python framework used to build and test exploits for binary CTF challenges and lab targets for CTF players and researchers. `Open Source` `Free` [Website](https://pwntools.com)
@@ -121,6 +122,7 @@ Tools and services for gathering information from public sources: internet-wide 
 - [crt.sh](https://hackingtools.ai/tools/crt-sh) - crt.sh is a free web service used to search Certificate Transparency logs for subdomains and TLS certificates for security teams and researchers. `Free` [Website](https://crt.sh/)
 - [dnsx (ProjectDiscovery)](https://hackingtools.ai/tools/dnsx) - dnsx by ProjectDiscovery is a free DNS toolkit used to resolve, probe, and filter large lists of hostnames for pentesters and recon teams on authorized targets. `Open Source` `Free` [Website](https://docs.projectdiscovery.io/tools/dnsx)
 - [httpx (ProjectDiscovery)](https://hackingtools.ai/tools/httpx) - httpx by ProjectDiscovery is a free HTTP probing toolkit used to check which hosts run live web servers and fingerprint them for recon and bug bounty teams. `Open Source` `Free` [Website](https://docs.projectdiscovery.io/tools/httpx)
+- [Instaloader](https://hackingtools.ai/tools/instaloader) - Instaloader is a free, open-source download tool used to archive Instagram media and metadata for OSINT researchers, forensic analysts, and developers. `Open Source` `Free` [Website](https://instaloader.github.io/)
 - [Katana (ProjectDiscovery)](https://hackingtools.ai/tools/katana) - Katana by ProjectDiscovery is a free web crawler used to map URLs, endpoints, and JavaScript files on sites for recon teams and authorized bug bounty hunters. `Open Source` `Free` [Website](https://docs.projectdiscovery.io/tools/katana)
 - [Maigret](https://hackingtools.ai/tools/maigret) - Maigret is a free, open source OSINT tool used to find accounts tied to a username across thousands of websites and build a profile report for investigators. `Open Source` `Free` [Website](https://maigret.readthedocs.io)
 - [Maltego](https://hackingtools.ai/tools/maltego) - Maltego is an OSINT and investigations platform for visual link analysis, with a free Basic Community Edition and paid Entry and Professional plans. `Freemium` [Website](https://www.maltego.com/)
@@ -335,6 +337,7 @@ Category page: [Mobile Security](https://hackingtools.ai/categories/mobile-secur
 
 Mobile security tools for assessing, reverse engineering, and hardening Android and iOS apps and devices for pentesters and AppSec teams.
 
+- [Androguard](https://hackingtools.ai/tools/androguard) - Androguard is a free, open-source Python toolkit used to parse, disassemble, and analyze Android APK and DEX files for mobile security analysts. `Open Source` `Free` [Website](https://github.com/androguard/androguard)
 - [Apktool](https://hackingtools.ai/tools/apktool) - Apktool is a free reverse engineering tool used to decode and rebuild Android APK resources and smali code for mobile app security reviewers. `Open Source` `Free` [Website](https://apktool.org)
 - [drozer](https://hackingtools.ai/tools/drozer) - drozer is a free dynamic analysis framework used to probe Android app IPC and attack surface for mobile security testers assessing devices they own. `Open Source` `Free` [Website](https://labs.reversec.com/tools/drozer)
 - [Frida](https://hackingtools.ai/tools/frida) - Frida is a free open-source dynamic instrumentation toolkit for hooking and tracing running apps on desktop, mobile and embedded platforms. `Open Source` `Free` [Website](https://frida.re/)
@@ -405,6 +408,7 @@ Wireless security tools for monitoring, auditing, and testing Wi-Fi, Bluetooth, 
 - [ESP32 Marauder](https://hackingtools.ai/tools/esp32-marauder) - ESP32 Marauder is a free, open-source firmware suite used to scan, capture, and test Wi-Fi and Bluetooth signals on ESP32 boards for wireless security testers. `Open Source` `Free` [Website](https://justcallmekokollc.com)
 - [hcxtools](https://hackingtools.ai/tools/hcxtools) - hcxtools is a free open-source suite of Linux tools used to convert Wi-Fi capture files into hashes for password recovery tools for wireless testers. `Open Source` `Free` [Website](https://github.com/ZerBea/hcxtools)
 - [Kismet](https://hackingtools.ai/tools/kismet) - Kismet is a free open-source wireless sniffer and WIDS used to detect Wi-Fi, Bluetooth, and RF devices for network defenders and authorized testers. `Open Source` `Free` [Website](https://www.kismetwireless.net/)
+- [Pwnagotchi](https://hackingtools.ai/tools/pwnagotchi) - Pwnagotchi is a free, open-source Raspberry Pi tool used to automate WPA handshake and PMKID capture for wireless security testers and researchers. `Open Source` `Free` [Website](https://pwnagotchi.org)
 - [WiFi Pineapple](https://hackingtools.ai/tools/wifi-pineapple) - WiFi Pineapple is a paid family of Hak5 hardware used to audit Wi-Fi networks and test rogue access point exposure for authorized wireless security testers. `Paid` [Website](https://shop.hak5.org/products/wifi-pineapple)
 - [Wifite2](https://hackingtools.ai/tools/wifite2) - Wifite2 is a free, open-source Python wireless auditor used to automate Wi-Fi assessment workflows on Linux for authorized pentesters and security teams. `Open Source` `Free` [Website](https://github.com/kimocoder/wifite2)
 
@@ -511,6 +515,7 @@ Honeypots and deception tools used to deploy decoy services and record attacker 
 
 - [Active Directory Security Tools: Audit, Attack Paths and Labs](https://hackingtools.ai/guides/active-directory-security-tools) - Active Directory security tools help you audit a domain, map the paths an attacker could take, assess specific weaknesses and practice in a safe lab.
 - [AI Hacking Tools: Autonomous Pentest Agents and Platforms](https://hackingtools.ai/guides/ai-hacking-tools) - AI hacking tools are security testing tools that use AI agents to plan, run and validate offensive tests, so a person reviews proven findings instead of a…
+- [Blue Team Practice Labs: Free & Paid SOC Platforms](https://hackingtools.ai/guides/blue-team-practice-labs) - Blue team practice labs give SOC analysts, incident responders, and aspiring defenders realistic logs, packet captures, memory images, and vulnerable…
 - [Cybersecurity Learning Platforms With Hands-On Labs](https://hackingtools.ai/guides/cybersecurity-learning-platforms) - Cybersecurity learning platforms give you hosted labs, courses and guided paths, so you can practice hands-on skills without building your own lab.
 - [GitHub Actions Security Tools: Audit and Harden Workflows](https://hackingtools.ai/guides/github-actions-security-tools) - GitHub Actions security tools check the workflow files, runners and repository settings that run your CI, so you can find and fix weak spots before a…
 - [Honeypot Tools Compared: OpenCanary vs T-Pot vs Cowrie](https://hackingtools.ai/guides/honeypot-tools-compared) - The best open-source honeypot depends on what you want to learn and how much hardware you can spare.
