@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-30. Tools: 333. Categories: 20. Guides: 10.
+Last updated: 2026-12-30. Tools: 337. Categories: 20. Guides: 10.
 
 ## Legend
 
@@ -93,6 +93,7 @@ Offensive security tools for authorized testing: exploitation frameworks, networ
 - [Parrot OS](https://hackingtools.ai/tools/parrot-os) - Debian-based open-source security OS from Parrot Security CIC, with Security, Home, HTB and related editions for authorized testing and privacy work. `Open Source` `Free` [Website](https://www.parrotsec.org/)
 - [PentAGI](https://hackingtools.ai/tools/pentagi) - PentAGI is a freemium, open-source, self-hosted system of AI agents used to run autonomous penetration tests against targets you are authorized to test. `Open Source` `Freemium` [Website](https://pentagi.com)
 - [Pentest-Swarm-AI](https://hackingtools.ai/tools/pentest-swarm-ai) - Pentest-Swarm-AI is a freemium AI penetration testing tool used to find and confirm web and API vulnerabilities for security teams and developers. `Open Source` `Freemium` [Website](https://armur.ai/open-source)
+- [PrivescCheck](https://hackingtools.ai/tools/privesccheck) - PrivescCheck is a free, open-source Windows security tool used to locate privilege escalation risks for penetration testers and system administrators. `Open Source` `Free` [Website](https://github.com/itm4n/PrivescCheck)
 - [pwndbg](https://hackingtools.ai/tools/pwndbg) - pwndbg is a free, open-source GDB and LLDB plugin used to inspect memory, heaps, and execution state for exploit developers and reverse engineers. `Open Source` `Free` [Website](https://pwndbg.re/)
 - [PwnDoc](https://hackingtools.ai/tools/pwndoc) - PwnDoc is a free, open-source web application used to write findings, manage vulnerability libraries, and generate DOCX reports for pentest teams. `Open Source` `Free` [Website](https://pwndoc.github.io/pwndoc/)
 - [pwntools](https://hackingtools.ai/tools/pwntools) - pwntools is a free open-source Python framework used to build and test exploits for binary CTF challenges and lab targets for CTF players and researchers. `Open Source` `Free` [Website](https://pwntools.com)
@@ -234,6 +235,7 @@ Tools and platforms for securing cloud workloads, configurations and control pla
 - [Checkov](https://hackingtools.ai/tools/checkov) - Checkov is a free static analysis tool used to find misconfigurations in infrastructure as code and open source packages for cloud and DevSecOps teams. `Open Source` `Free` [Website](https://www.checkov.io)
 - [Cloud Custodian](https://hackingtools.ai/tools/cloud-custodian) - Cloud Custodian is a free rules engine used to define and enforce cloud resource policies across AWS, Azure, and GCP for cloud security and platform teams. `Open Source` `Free` [Website](https://cloudcustodian.io)
 - [CloudFox](https://hackingtools.ai/tools/cloudfox) - CloudFox is a free cloud situational-awareness tool used to map attack paths in AWS, Azure, and GCP for pentesters on authorized cloud assessments. `Open Source` `Free` [Website](https://bishopfox.com/blog/introducing-cloudfox)
+- [CloudQuery](https://hackingtools.ai/tools/cloudquery) - CloudQuery is a freemium data integration tool used to sync cloud assets into SQL databases for platform engineers and cloud security teams. `Open Source` `Freemium` [Website](https://www.cloudquery.io)
 - [Cyera](https://hackingtools.ai/tools/cyera) - Cyera is a paid data security platform used to find and classify sensitive data and govern identities and AI agents for enterprise security teams. `Paid` [Website](https://www.cyera.com)
 - [Docker Bench for Security](https://hackingtools.ai/tools/docker-bench-security) - Docker Bench for Security is a free script used to check Docker hosts against CIS Docker Benchmark practices for platform and security teams. `Open Source` `Free` [Website](https://github.com/docker/docker-bench-security)
 - [Falco](https://hackingtools.ai/tools/falco) - Falco is a free open-source runtime security tool used to detect suspicious behavior in hosts, containers, and Kubernetes in real time for cloud security teams. `Open Source` `Free` [Website](https://falco.org)
@@ -339,6 +341,7 @@ Mobile security tools for assessing, reverse engineering, and hardening Android 
 
 - [Androguard](https://hackingtools.ai/tools/androguard) - Androguard is a free, open-source Python toolkit used to parse, disassemble, and analyze Android APK and DEX files for mobile security analysts. `Open Source` `Free` [Website](https://github.com/androguard/androguard)
 - [Apktool](https://hackingtools.ai/tools/apktool) - Apktool is a free reverse engineering tool used to decode and rebuild Android APK resources and smali code for mobile app security reviewers. `Open Source` `Free` [Website](https://apktool.org)
+- [Corellium](https://hackingtools.ai/tools/corellium) - Corellium is a paid virtual hardware platform used to run Arm-native iOS, Android, and IoT devices for mobile pentesters and security researchers. `Paid` [Website](https://www.corellium.com/)
 - [drozer](https://hackingtools.ai/tools/drozer) - drozer is a free dynamic analysis framework used to probe Android app IPC and attack surface for mobile security testers assessing devices they own. `Open Source` `Free` [Website](https://labs.reversec.com/tools/drozer)
 - [Frida](https://hackingtools.ai/tools/frida) - Frida is a free open-source dynamic instrumentation toolkit for hooking and tracing running apps on desktop, mobile and embedded platforms. `Open Source` `Free` [Website](https://frida.re/)
 - [jadx](https://hackingtools.ai/tools/jadx) - jadx is a Dex-to-Java decompiler used to read Android APK and dex packages for security reviewers, and it is free under the Apache 2.0 license. `Open Source` `Free` [Website](https://github.com/skylot/jadx)
@@ -346,6 +349,7 @@ Mobile security tools for assessing, reverse engineering, and hardening Android 
 - [MobSF](https://hackingtools.ai/tools/mobsf) - Open-source framework for static and dynamic security testing of Android, iOS and Windows mobile apps via a self-hosted web UI. `Open Source` `Freemium` [Website](https://mobsf.github.io/Mobile-Security-Framework-MobSF/)
 - [MVT (Mobile Verification Toolkit)](https://hackingtools.ai/tools/mvt) - MVT is a source-available forensic toolkit from Amnesty International's Security Lab that checks Android and iOS data for traces of known spyware. `Free` [Website](https://mvt.re)
 - [objection](https://hackingtools.ai/tools/objection) - objection is a free open-source runtime mobile exploration toolkit used to inspect iOS and Android apps without a jailbreak for mobile security testers. `Open Source` `Free` [Website](https://github.com/sensepost/objection)
+- [reFlutter](https://hackingtools.ai/tools/reflutter) - reFlutter is a free, open-source framework used to patch Flutter engines, bypass TLS pinning, and dump Dart offsets for mobile security testers. `Open Source` `Free` [Website](https://github.com/Impact-I/reFlutter)
 
 ## AI & LLM Security
 

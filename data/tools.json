@@ -1518,6 +1518,28 @@
       "summary": "CloudGoat is a free, open source tool from Rhino Security Labs used to deploy vulnerable by design AWS scenarios for cloud security learners and pentesters."
     },
     {
+      "category": "Cloud Security",
+      "category_slug": "cloud-security",
+      "category_url": "https://hackingtools.ai/categories/cloud-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/cloudquery",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "CloudQuery",
+      "official_url": "https://www.cloudquery.io",
+      "open_source": true,
+      "pricing": "freemium",
+      "secondary_categories": [
+        {
+          "name": "Vulnerability Management",
+          "slug": "vulnerability-management",
+          "url": "https://hackingtools.ai/categories/vulnerability-management"
+        }
+      ],
+      "slug": "cloudquery",
+      "summary": "CloudQuery is a freemium data integration tool used to sync cloud assets into SQL databases for platform engineers and cloud security teams."
+    },
+    {
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
@@ -1598,6 +1620,28 @@
       ],
       "slug": "commix",
       "summary": "Commix is a free command-injection exploitation tool used to detect and exploit OS command injection flaws in web apps for pentesters on authorized targets."
+    },
+    {
+      "category": "Mobile Security",
+      "category_slug": "mobile-security",
+      "category_url": "https://hackingtools.ai/categories/mobile-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/corellium",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Corellium",
+      "official_url": "https://www.corellium.com/",
+      "open_source": null,
+      "pricing": "paid",
+      "secondary_categories": [
+        {
+          "name": "Hardware & IoT Security",
+          "slug": "hardware-iot-security",
+          "url": "https://hackingtools.ai/categories/hardware-iot-security"
+        }
+      ],
+      "slug": "corellium",
+      "summary": "Corellium is a paid virtual hardware platform used to run Arm-native iOS, Android, and IoT devices for mobile pentesters and security researchers."
     },
     {
       "category": "Defensive Security & Monitoring",
@@ -4838,6 +4882,28 @@
       "summary": "Plaso is a free open-source timeline tool used to extract timestamped events from disk images and logs for digital forensic investigators and analysts."
     },
     {
+      "category": "Offensive Security & Pentesting",
+      "category_slug": "offensive-security",
+      "category_url": "https://hackingtools.ai/categories/offensive-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/privesccheck",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "PrivescCheck",
+      "official_url": "https://github.com/itm4n/PrivescCheck",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Defensive Security & Monitoring",
+          "slug": "defensive-security",
+          "url": "https://hackingtools.ai/categories/defensive-security"
+        }
+      ],
+      "slug": "privesccheck",
+      "summary": "PrivescCheck is a free, open-source Windows security tool used to locate privilege escalation risks for penetration testers and system administrators."
+    },
+    {
       "category": "AI & LLM Security",
       "category_slug": "ai-llm-security",
       "category_url": "https://hackingtools.ai/categories/ai-llm-security",
@@ -5214,6 +5280,28 @@
       ],
       "slug": "redwitness",
       "summary": "RedWitness is a free open-source, self-hosted platform used to red-team LLM apps, RAG pipelines, and agents for security testers and AI teams."
+    },
+    {
+      "category": "Mobile Security",
+      "category_slug": "mobile-security",
+      "category_url": "https://hackingtools.ai/categories/mobile-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/reflutter",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "reFlutter",
+      "official_url": "https://github.com/Impact-I/reFlutter",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Malware Analysis & Reverse Engineering",
+          "slug": "malware-analysis",
+          "url": "https://hackingtools.ai/categories/malware-analysis"
+        }
+      ],
+      "slug": "reflutter",
+      "summary": "reFlutter is a free, open-source framework used to patch Flutter engines, bypass TLS pinning, and dump Dart offsets for mobile security testers."
     },
     {
       "category": "Malware Analysis & Reverse Engineering",
