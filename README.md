@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2026-12-30. Tools: 337. Categories: 20. Guides: 10.
+Last updated: 2027-01-01. Tools: 340. Categories: 20. Guides: 11.
 
 ## Legend
 
@@ -325,6 +325,7 @@ Discovery, prioritization and tracking of known weaknesses across assets: vulner
 
 - [Bugcrowd](https://hackingtools.ai/tools/bugcrowd) - Bugcrowd is a crowdsourced security platform for bug bounties, VDPs, pen testing and red team programs, with researcher matching and triage. `Freemium` [Website](https://www.bugcrowd.com/)
 - [DefectDojo](https://hackingtools.ai/tools/defectdojo) - DefectDojo is an open-source vulnerability management platform used to import, deduplicate, and track scanner findings for AppSec and DevSecOps teams. `Open Source` `Freemium` [Website](https://defectdojo.com)
+- [Faraday](https://hackingtools.ai/tools/faraday) - Faraday is a freemium collaboration platform used to organize security findings and coordinate remediation for penetration testers and security teams. `Open Source` `Freemium` [Website](https://faradaysec.com)
 - [Greenbone Community Edition (OpenVAS)](https://hackingtools.ai/tools/greenbone) - Greenbone Community Edition is the free OpenVAS stack for known network weaknesses. The Community Feed is free; paid OPENVAS products add the Enterprise Feed. `Open Source` `Free` [Website](https://www.greenbone.net/en/)
 - [Grype](https://hackingtools.ai/tools/grype) - Grype is a free open-source vulnerability scanner from Anchore used to find known flaws in container images, filesystems, and SBOMs for DevSecOps teams. `Open Source` `Free` [Website](https://oss.anchore.com/docs/guides/vulnerability/)
 - [HackerOne](https://hackingtools.ai/tools/hackerone) - Commercial CTEM platform for bug bounty, vulnerability disclosure, validation and remediation workflows with researcher and AI-assisted testing. `Freemium` [Website](https://www.hackerone.com/)
@@ -344,6 +345,7 @@ Mobile security tools for assessing, reverse engineering, and hardening Android 
 - [Corellium](https://hackingtools.ai/tools/corellium) - Corellium is a paid virtual hardware platform used to run Arm-native iOS, Android, and IoT devices for mobile pentesters and security researchers. `Paid` [Website](https://www.corellium.com/)
 - [drozer](https://hackingtools.ai/tools/drozer) - drozer is a free dynamic analysis framework used to probe Android app IPC and attack surface for mobile security testers assessing devices they own. `Open Source` `Free` [Website](https://labs.reversec.com/tools/drozer)
 - [Frida](https://hackingtools.ai/tools/frida) - Frida is a free open-source dynamic instrumentation toolkit for hooking and tracing running apps on desktop, mobile and embedded platforms. `Open Source` `Free` [Website](https://frida.re/)
+- [HTTP Toolkit](https://hackingtools.ai/tools/http-toolkit) - HTTP Toolkit is a freemium, open-source proxy used to intercept, inspect, and rewrite HTTP and HTTPS traffic for developers and security testers. `Open Source` `Freemium` [Website](https://httptoolkit.com)
 - [jadx](https://hackingtools.ai/tools/jadx) - jadx is a Dex-to-Java decompiler used to read Android APK and dex packages for security reviewers, and it is free under the Apache 2.0 license. `Open Source` `Free` [Website](https://github.com/skylot/jadx)
 - [MESHadb](https://hackingtools.ai/tools/meshadb) - MESHadb is a free open-source public-beta tool from BARGHEST, used for consensual remote Android forensics over an encrypted peer-to-peer ADB tunnel. `Open Source` `Free` [Website](https://docs.meshforensics.org/)
 - [MobSF](https://hackingtools.ai/tools/mobsf) - Open-source framework for static and dynamic security testing of Android, iOS and Windows mobile apps via a self-hosted web UI. `Open Source` `Freemium` [Website](https://mobsf.github.io/Mobile-Security-Framework-MobSF/)
@@ -427,6 +429,7 @@ Web3 and blockchain security tools for auditing smart contracts, fuzzing invaria
 - [Certora Prover](https://hackingtools.ai/tools/certora-prover) - Certora Prover is a freemium open-source formal verification tool used to prove smart contract rules on EVM, Solana, and Stellar for auditors and developers. `Open Source` `Freemium` [Website](https://www.certora.com)
 - [Echidna](https://hackingtools.ai/tools/echidna) - Echidna is a free open-source smart contract fuzzer used to break user-defined invariants in Ethereum contracts for auditors and security engineers. `Open Source` `Free` [Website](https://secure-contracts.com/program-analysis/echidna/index.html)
 - [Foundry](https://hackingtools.ai/tools/foundry) - Foundry is a free open-source Solidity development and testing toolkit used to build, fuzz, and debug smart contracts for auditors and developers. `Open Source` `Free` [Website](https://getfoundry.sh/)
+- [Halmos](https://hackingtools.ai/tools/halmos) - Halmos is a free, open-source symbolic testing tool used to verify EVM smart contract invariants and edge cases for Web3 auditors and engineers. `Open Source` `Free` [Website](https://github.com/a16z/halmos)
 - [Medusa Smart Contract Fuzzer](https://hackingtools.ai/tools/medusa-fuzzer) - Medusa Smart Contract Fuzzer is a free open-source, coverage-guided Solidity fuzzer used to find property and assertion bugs for developers and auditors. `Open Source` `Free` [Website](https://secure-contracts.com/program-analysis/medusa/docs/src/)
 - [Sequent Alan](https://hackingtools.ai/tools/sequent-alan) - Sequent Alan is a paid early-access prover agent used to turn approved safety rules into machine-checked proofs for Vyper contract teams and auditors. `Paid` [Website](https://sequent.inc/alan/)
 - [Slither](https://hackingtools.ai/tools/slither) - Slither is a free open-source static analyzer for Solidity and Vyper used to find smart contract vulnerabilities before deployment for auditors. `Open Source` `Free` [Website](https://github.com/crytic/slither)
@@ -524,6 +527,7 @@ Honeypots and deception tools used to deploy decoy services and record attacker 
 - [GitHub Actions Security Tools: Audit and Harden Workflows](https://hackingtools.ai/guides/github-actions-security-tools) - GitHub Actions security tools check the workflow files, runners and repository settings that run your CI, so you can find and fix weak spots before a…
 - [Honeypot Tools Compared: OpenCanary vs T-Pot vs Cowrie](https://hackingtools.ai/guides/honeypot-tools-compared) - The best open-source honeypot depends on what you want to learn and how much hardware you can spare.
 - [How to Get Into Cybersecurity: A Beginner Roadmap](https://hackingtools.ai/guides/how-to-get-into-cybersecurity) - To get into cybersecurity, learn the fundamentals first (networking, Linux, Windows and basic scripting), pick one starting path such as SOC analyst…
+- [Nessus Alternatives: Open-Source & Cloud Vuln Scanners](https://hackingtools.ai/guides/nessus-alternatives) - Tenable Nessus is one of the best-known commercial network vulnerability scanners, but teams frequently look for alternatives when they need an open-source…
 - [Web App Pentesting Tools: Scanners, Fuzzers & Proxies](https://hackingtools.ai/guides/web-application-pentesting-tools) - A practical web application pentest runs in stages rather than relying on a single scanner.
 - [Web Proxy Tools: Burp Suite vs Caido vs ZAP](https://hackingtools.ai/guides/web-proxy-tools) - An intercepting web proxy sits between your browser or API client and a target server so you can inspect, pause, modify, and replay HTTP, HTTPS, and…
 - [What Is Dynamic Weird Machine Programming?](https://hackingtools.ai/guides/what-is-dynamic-weird-machine-programming) - Dynamic weird machine programming is a technique OpenAI described on 15 December 2026, in which a reasoning model stays involved while an exploit runs and…

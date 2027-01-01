@@ -226,10 +226,19 @@
       "url": "https://hackingtools.ai/guides/how-to-get-into-cybersecurity"
     },
     {
+      "date_modified": "2027-01-01T09:39:01.940Z",
+      "description": "Tenable Nessus is one of the best-known commercial network vulnerability scanners, but teams frequently look for alternatives when they need an open-source\u2026",
+      "lastmod": "2027-01-01T09:39:01.940Z",
+      "order": 7,
+      "slug": "nessus-alternatives",
+      "title": "Nessus Alternatives: Open-Source & Cloud Vuln Scanners",
+      "url": "https://hackingtools.ai/guides/nessus-alternatives"
+    },
+    {
       "date_modified": "2026-12-28T09:45:27.270Z",
       "description": "A practical web application pentest runs in stages rather than relying on a single scanner.",
       "lastmod": "2026-12-28T09:45:27.270Z",
-      "order": 7,
+      "order": 8,
       "slug": "web-application-pentesting-tools",
       "title": "Web App Pentesting Tools: Scanners, Fuzzers & Proxies",
       "url": "https://hackingtools.ai/guides/web-application-pentesting-tools"
@@ -238,7 +247,7 @@
       "date_modified": "2026-12-21T08:33:16.319Z",
       "description": "An intercepting web proxy sits between your browser or API client and a target server so you can inspect, pause, modify, and replay HTTP, HTTPS, and\u2026",
       "lastmod": "2026-12-21T08:33:16.319Z",
-      "order": 8,
+      "order": 9,
       "slug": "web-proxy-tools",
       "title": "Web Proxy Tools: Burp Suite vs Caido vs ZAP",
       "url": "https://hackingtools.ai/guides/web-proxy-tools"
@@ -247,7 +256,7 @@
       "date_modified": "2026-12-16T15:24:14.555Z",
       "description": "Dynamic weird machine programming is a technique OpenAI described on 15 December 2026, in which a reasoning model stays involved while an exploit runs and\u2026",
       "lastmod": "2026-12-16T15:24:14.555Z",
-      "order": 9,
+      "order": 10,
       "slug": "what-is-dynamic-weird-machine-programming",
       "title": "What Is Dynamic Weird Machine Programming?",
       "url": "https://hackingtools.ai/guides/what-is-dynamic-weird-machine-programming"
@@ -2396,6 +2405,28 @@
       "summary": "Falco is a free open-source runtime security tool used to detect suspicious behavior in hosts, containers, and Kubernetes in real time for cloud security teams."
     },
     {
+      "category": "Vulnerability Management",
+      "category_slug": "vulnerability-management",
+      "category_url": "https://hackingtools.ai/categories/vulnerability-management",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/faraday",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Faraday",
+      "official_url": "https://faradaysec.com",
+      "open_source": true,
+      "pricing": "freemium",
+      "secondary_categories": [
+        {
+          "name": "Offensive Security & Pentesting",
+          "slug": "offensive-security",
+          "url": "https://hackingtools.ai/categories/offensive-security"
+        }
+      ],
+      "slug": "faraday",
+      "summary": "Faraday is a freemium collaboration platform used to organize security findings and coordinate remediation for penetration testers and security teams."
+    },
+    {
       "category": "Offensive Security & Pentesting",
       "category_slug": "offensive-security",
       "category_url": "https://hackingtools.ai/categories/offensive-security",
@@ -3063,6 +3094,22 @@
       "summary": "Hadrian is a paid offensive security platform used to find and validate exploitable external exposures and run AI pentests for enterprise security teams."
     },
     {
+      "category": "Web3 & Blockchain Security",
+      "category_slug": "web3-blockchain-security",
+      "category_url": "https://hackingtools.ai/categories/web3-blockchain-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/halmos",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "Halmos",
+      "official_url": "https://github.com/a16z/halmos",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [],
+      "slug": "halmos",
+      "summary": "Halmos is a free, open-source symbolic testing tool used to verify EVM smart contract invariants and edge cases for Web3 auditors and engineers."
+    },
+    {
       "category": "Secrets & Software Supply Chain",
       "category_slug": "secrets-software-supply-chain",
       "category_url": "https://hackingtools.ai/categories/secrets-software-supply-chain",
@@ -3230,6 +3277,28 @@
       ],
       "slug": "horizon3-nodezero",
       "summary": "NodeZero is a paid autonomous pentesting platform from Horizon3.ai used to find and safely exploit attack paths inside and outside a network for security teams."
+    },
+    {
+      "category": "Mobile Security",
+      "category_slug": "mobile-security",
+      "category_url": "https://hackingtools.ai/categories/mobile-security",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/http-toolkit",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "HTTP Toolkit",
+      "official_url": "https://httptoolkit.com",
+      "open_source": true,
+      "pricing": "freemium",
+      "secondary_categories": [
+        {
+          "name": "Application Security",
+          "slug": "application-security",
+          "url": "https://hackingtools.ai/categories/application-security"
+        }
+      ],
+      "slug": "http-toolkit",
+      "summary": "HTTP Toolkit is a freemium, open-source proxy used to intercept, inspect, and rewrite HTTP and HTTPS traffic for developers and security testers."
     },
     {
       "category": "OSINT & Reconnaissance",
