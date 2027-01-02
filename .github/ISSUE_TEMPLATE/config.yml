@@ -3,3 +3,6 @@ contact_links:
   - name: hackingtools.ai
     url: https://hackingtools.ai
     about: Browse the published catalog, categories, and guides.
+  - name: hackingtools.ai brief
+    url: https://hackingtools.ai/newsletter
+    about: Subscribe to the weekly cybersecurity newsletter.
