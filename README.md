@@ -4,7 +4,7 @@ This is a curated list of hacking tools, cybersecurity tools, and penetration te
 
 Use these tools only on systems you own or are authorized to test. This list is for authorized security testing, research, and education.
 
-Last updated: 2027-01-01. Tools: 340. Categories: 20. Guides: 11.
+Last updated: 2027-01-01. Tools: 342. Categories: 20. Guides: 11.
 
 ## Legend
 
@@ -482,7 +482,9 @@ Category page: [Adversary Simulation & Purple Teaming](https://hackingtools.ai/c
 
 Adversary simulation and purple teaming tools for emulating attacker techniques and validating detections for SOC and detection engineering teams.
 
+- [AdaptixC2](https://hackingtools.ai/tools/adaptixc2) - AdaptixC2 is a free, open-source command and control framework used to coordinate post-exploitation and adversary emulation for authorized red teams. `Open Source` `Free` [Website](https://adaptix-framework.gitbook.io/adaptix-framework)
 - [Atomic Red Team](https://hackingtools.ai/tools/atomic-red-team) - Atomic Red Team is a free library of small ATT&CK-mapped tests used to validate detection and response coverage for blue teams and detection engineers. `Open Source` `Free` [Website](https://atomicredteam.io)
+- [DeTTECT](https://hackingtools.ai/tools/dettect) - DeTTECT is a free, open-source framework used to score log visibility, map detection coverage, and prioritize MITRE ATT&CK gaps for blue teams. `Open Source` `Free` [Website](https://github.com/rabobank-cdc/DeTTECT)
 - [Empire](https://hackingtools.ai/tools/empire) - Empire is a free, open-source post-exploitation framework used to run adversary emulation and red team operations for authorized security testers. `Open Source` `Free` [Website](https://bc-security.gitbook.io/empire-wiki)
 - [Gophish](https://hackingtools.ai/tools/gophish) - Gophish is a free, open-source framework used to run phishing simulations and measure staff awareness for security teams testing their own organizations. `Open Source` `Free` [Website](https://getgophish.com/)
 - [Mythic](https://hackingtools.ai/tools/mythic) - Mythic is a free collaborative command-and-control framework used to run red team and purple team operations with many payload types for authorized assessments. `Open Source` `Free` [Website](https://docs.mythic-c2.net)

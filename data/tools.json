@@ -325,6 +325,28 @@
       "summary": "AbuseIPDB is a freemium IP abuse reporting and reputation service with a free API tier plus paid Basic and Premium plans for higher limits."
     },
     {
+      "category": "Adversary Simulation & Purple Teaming",
+      "category_slug": "adversary-simulation-purple-teaming",
+      "category_url": "https://hackingtools.ai/categories/adversary-simulation-purple-teaming",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/adaptixc2",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "AdaptixC2",
+      "official_url": "https://adaptix-framework.gitbook.io/adaptix-framework",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Offensive Security & Pentesting",
+          "slug": "offensive-security",
+          "url": "https://hackingtools.ai/categories/offensive-security"
+        }
+      ],
+      "slug": "adaptixc2",
+      "summary": "AdaptixC2 is a free, open-source command and control framework used to coordinate post-exploitation and adversary emulation for authorized red teams."
+    },
+    {
       "category": "Web3 & Blockchain Security",
       "category_slug": "web3-blockchain-security",
       "category_url": "https://hackingtools.ai/categories/web3-blockchain-security",
@@ -2043,6 +2065,28 @@
       "secondary_categories": [],
       "slug": "detect-it-easy",
       "summary": "Detect It Easy is a free file identification tool used to detect compilers, packers, and file types for malware analysts and reverse engineers."
+    },
+    {
+      "category": "Adversary Simulation & Purple Teaming",
+      "category_slug": "adversary-simulation-purple-teaming",
+      "category_url": "https://hackingtools.ai/categories/adversary-simulation-purple-teaming",
+      "date_modified": null,
+      "hackingtools_url": "https://hackingtools.ai/tools/dettect",
+      "last_reviewed": null,
+      "lastmod": null,
+      "name": "DeTTECT",
+      "official_url": "https://github.com/rabobank-cdc/DeTTECT",
+      "open_source": true,
+      "pricing": "free",
+      "secondary_categories": [
+        {
+          "name": "Defensive Security & Monitoring",
+          "slug": "defensive-security",
+          "url": "https://hackingtools.ai/categories/defensive-security"
+        }
+      ],
+      "slug": "dettect",
+      "summary": "DeTTECT is a free, open-source framework used to score log visibility, map detection coverage, and prioritize MITRE ATT&CK gaps for blue teams."
     },
     {
       "category": "Digital Forensics & Incident Response",
